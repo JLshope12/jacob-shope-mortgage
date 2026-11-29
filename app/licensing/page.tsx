@@ -2,6 +2,9 @@ import Link from "next/link";
 import { LegalPage } from "@/components/legal/LegalPage";
 
 const JACOB_NMLS_URL = "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2090979";
+const NMLS_SEARCH_URL = "https://www.nmlsconsumeraccess.org/";
+const NC_LICENSE_SEARCH_URL = "https://nccob.nc.gov/financial-institutions/mortgage/search-mortgage-licensees";
+const BLOC_PROFILE_URL = "https://www.businessleadersofcharlotte.com/Sys/PublicProfile/75758528";
 const MPIRE_URL = "https://www.mpirefinancialgroup.com/";
 const LINKEDIN_URL = "https://www.linkedin.com/in/jacob-shope-9b8972282";
 const GOOGLE_BUSINESS_URL =
@@ -10,7 +13,7 @@ const GOOGLE_BUSINESS_URL =
 export const metadata = {
   title: "Jacob Shope Licensing | NMLS# 2090979 | Mpire Financial",
   description:
-    "Licensing and disclosure information for Jacob Shope, Mortgage Loan Officer NMLS# 2090979 with Mpire Financial LLC, NMLS# 2108504.",
+    "Licensing and disclosure information for Jacob Shope, Mortgage Loan Officer NMLS# 2090979 with Mpire Financial Group LLC, NMLS# 2108504.",
   alternates: { canonical: "/licensing" },
   authors: [{ name: "Jacob Shope", url: "/about" }],
 };
@@ -24,8 +27,8 @@ const schema = {
   about: { "@id": "https://jacobshopemortgage.com/#jacob-shope" },
   publisher: { "@id": "https://jacobshopemortgage.com/#mpire-financial" },
   isPartOf: { "@id": "https://jacobshopemortgage.com/#website" },
-  dateModified: "2026-09-22",
-  citation: [JACOB_NMLS_URL, MPIRE_URL, LINKEDIN_URL, GOOGLE_BUSINESS_URL],
+  dateModified: "2026-11-29",
+  citation: [JACOB_NMLS_URL, NMLS_SEARCH_URL, NC_LICENSE_SEARCH_URL, MPIRE_URL, LINKEDIN_URL, GOOGLE_BUSINESS_URL, BLOC_PROFILE_URL],
 };
 
 export default function LicensingPage() {
@@ -34,7 +37,7 @@ export default function LicensingPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <LegalPage
         title="Licensing and Disclosures"
-        updated="September 22, 2026"
+        updated="November 29, 2026"
         sections={[
           {
             title: "Jacob Shope",
@@ -42,7 +45,7 @@ export default function LicensingPage() {
               <>
                 <p>Jacob Shope, Mortgage Loan Officer, NMLS# 2090979.</p>
                 <p>
-                  Mortgage guidance and educational resources on this site are associated with Jacob Shope and his work with Mpire Financial LLC.
+                  Mortgage guidance and educational resources on this site are associated with Jacob Shope and his work with Mpire Financial Group LLC.
                 </p>
                 <p>
                   <Link className="font-medium text-gold underline" href="/about" rel="author">
@@ -53,10 +56,10 @@ export default function LicensingPage() {
             ),
           },
           {
-            title: "Mpire Financial LLC",
+            title: "Mpire Financial Group LLC",
             content: (
               <>
-                <p>Mpire Financial LLC, NMLS# 2108504.</p>
+                <p>Mpire Financial Group LLC, NMLS# 2108504.</p>
                 <p>189 S Orange Ave #2020, Orlando, FL 32801.</p>
                 <p>
                   <a
@@ -74,6 +77,7 @@ export default function LicensingPage() {
           {
             title: "Consumer verification",
             content: (
+              <>
               <p>
                 Verify Jacob Shope&apos;s NMLS# 2090979 directly through{" "}
                 <a
@@ -86,6 +90,26 @@ export default function LicensingPage() {
                 </a>
                 .
               </p>
+              <p>
+                You can also search for the company using NMLS# 2108504 at{" "}
+                <a className="font-medium text-gold underline" href={NMLS_SEARCH_URL} target="_blank" rel="noopener noreferrer">
+                  the official NMLS Consumer Access website
+                </a>
+                . Review both records for authorization in the state where the property is located.
+                North Carolina consumers can also use the{" "}
+                <a className="font-medium text-gold underline" href={NC_LICENSE_SEARCH_URL} target="_blank" rel="noopener noreferrer">
+                  NC Office of the Commissioner of Banks mortgage licensee search
+                </a>
+                .
+              </p>
+              <p>
+                My{" "}
+                <a className="font-medium text-gold underline" href={BLOC_PROFILE_URL} target="_blank" rel="noopener noreferrer">
+                  Business Leaders of Charlotte member profile
+                </a>{" "}
+                lists my mortgage role, company affiliation and website. Membership is separate from regulatory licensing.
+              </p>
+              </>
             ),
           },
           {
