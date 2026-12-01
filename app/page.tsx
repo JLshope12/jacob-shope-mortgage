@@ -318,6 +318,16 @@ export default function Home() {
               matter, and what happens next.
             </p>
             <Link href="/about" className="mt-7 inline-flex rounded-lg bg-navy px-6 py-3 font-semibold text-white hover:bg-slate">Read My Story</Link>
+            <p className="mt-5 text-sm leading-relaxed text-charcoal">
+              Before choosing a mortgage professional, you can check my individual NMLS number (2090979)
+              through NMLS Consumer Access. My local Business Leaders of Charlotte member profile also
+              lists my mortgage role, Mpire Financial affiliation, and this website.
+            </p>
+            <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
+              <a href="https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2090979" className="text-gold hover:underline">Verify my NMLS record</a>
+              <a href="https://www.businessleadersofcharlotte.com/Sys/PublicProfile/75758528" className="text-gold hover:underline">Business Leaders of Charlotte member profile</a>
+              <Link href="/licensing" className="text-gold hover:underline">Licensing and disclosures</Link>
+            </div>
           </div>
         </div>
       </section>
