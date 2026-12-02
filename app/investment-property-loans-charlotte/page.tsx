@@ -3,6 +3,7 @@ import { AuthorBox } from "@/components/seo/AuthorBox";
 
 const origin = "https://jacobshopemortgage.com";
 const pageUrl = `${origin}/investment-property-loans-charlotte`;
+const FANNIE_OCCUPANCY = "https://selling-guide.fanniemae.com/sel/b2-1.1-01/occupancy-types";
 const FANNIE_RENTAL_INCOME = "https://selling-guide.fanniemae.com/sel/b3-3.8-02/rental-income-subject-property";
 const FANNIE_RENTAL_GENERAL = "https://selling-guide.fanniemae.com/sel/b3-3.8-01/rental-income";
 const FANNIE_SHORT_TERM = "https://selling-guide.fanniemae.com/sel/b3-3.8-03/rental-income-subject-property-short-term-rental";
@@ -22,6 +23,7 @@ const FAQS = [
   ["What types of investment property financing should I compare?", "Depending on the property and borrower, it can make sense to compare conventional investment financing, DSCR loans, bridge financing, home-equity strategies, cash-out refinancing, and other investor-focused options."],
   ["Is DSCR financing the same as a conventional investment loan?", "No. DSCR programs generally focus more heavily on property cash flow, while conventional financing typically relies more on the borrower's personal income, assets, credit, and agency guidelines."],
   ["Can rental income help with qualification?", "It can in some loan structures. The amount and documentation that may be used depend on the program, property, lease or market-rent evidence, borrower history, and applicable underwriting rules."],
+  ["Can I buy a builder model home and lease it back before moving in?", "A leaseback that prevents you from moving in within the required occupancy period generally needs investment-property financing rather than a standard principal-residence loan. Disclose the full agreement to the lender before choosing the loan type; any exception must be expressly permitted under the applicable rules."],
   ["Should I choose an investment loan based only on rate?", "Usually not. Cash required, reserves, prepayment terms, appraisal requirements, property eligibility, documentation, expected cash flow, and the planned hold period can matter as much as the note rate."],
   ["Can a Charlotte short-term rental qualify using projected Airbnb income?", "Possibly, but projected booking revenue alone is not a loan approval. Fannie Mae has specific documentation rules for eligible one-unit investment-property short-term rentals, including evidence of lawful operation and qualifying rent. DSCR and other investor lenders may use different standards."],
 ] as const;
@@ -38,8 +40,8 @@ export default function InvestmentPropertyLoansCharlottePage() {
         author: { "@id": `${origin}/#jacob-shope` },
         publisher: { "@id": `${origin}/#mpire-financial` },
         mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
-        dateModified: "2026-11-13",
-        citation: [FANNIE_RENTAL_INCOME, FANNIE_RENTAL_GENERAL, FANNIE_SHORT_TERM, MECK_TAX, IREDELL_PROPERTY_SEARCH, NC_TENANT_DEPOSITS],
+        dateModified: "2026-12-02",
+        citation: [FANNIE_OCCUPANCY, FANNIE_RENTAL_INCOME, FANNIE_RENTAL_GENERAL, FANNIE_SHORT_TERM, MECK_TAX, IREDELL_PROPERTY_SEARCH, NC_TENANT_DEPOSITS],
       },
       {
         "@type": "WebPage",
@@ -102,6 +104,34 @@ export default function InvestmentPropertyLoansCharlottePage() {
               <p className="mt-3 leading-relaxed text-charcoal">{body}</p>
             </div>
           ))}
+        </section>
+
+        <section className="mt-14 rounded-2xl border border-navy/10 bg-white p-8">
+          <h2 className="text-2xl font-bold text-navy">Buying a Charlotte model home with a builder leaseback</h2>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            Some builders sell a model home and rent it from the buyer while they finish selling homes in the community.
+            Even if you plan to live there eventually, the leaseback can change which mortgage options are available at closing.
+            Fannie Mae&apos;s occupancy guidance dated November 4, 2026 generally requires a principal-residence borrower to move
+            in within 60 days of signing the security instrument and remain in residence for at least a year after moving in,
+            subject to permitted exceptions.
+          </p>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            For example, a contract granting the builder exclusive use for 12 months would normally be incompatible with
+            that standard move-in requirement. Review investment-property financing first unless the lender confirms a
+            permitted alternative in writing. Future plans to occupy the home do not by themselves establish current
+            primary-residence eligibility.
+          </p>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            Before signing, review the lease term, rent, renewal and termination rights, maintenance responsibilities,
+            insurance, HOA restrictions and the condition in which the builder must return the home. Share the complete
+            lease with the lender: contract rent is not automatically qualifying rental income, and loan approval is
+            separate from whether the lease makes financial sense.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-4 text-sm font-medium">
+            <a href={FANNIE_OCCUPANCY} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">Fannie Mae: Occupancy Types</a>
+            <Link href="/mortgage-preapproval-charlotte" className="text-gold hover:underline">Mortgage Pre-Approval</Link>
+            <Link href="/dscr-loans-charlotte" className="text-gold hover:underline">Compare DSCR Financing</Link>
+          </div>
         </section>
 
         <section className="mt-14 rounded-2xl bg-white p-8 ring-1 ring-navy/5">
