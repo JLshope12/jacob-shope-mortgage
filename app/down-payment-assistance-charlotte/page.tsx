@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { AuthorBox } from "@/components/seo/AuthorBox";
 
 const FAQS = [
   {
@@ -33,6 +34,7 @@ export const metadata = {
   description:
     "Learn about Charlotte and North Carolina down payment assistance programs, including HouseCharlotte and NC Home Advantage. Jacob Shope explains eligibility, loan options, and next steps.",
   alternates: { canonical: "/down-payment-assistance-charlotte" },
+  authors: [{ name: "Jacob Shope", url: "/about" }],
 };
 
 export default function DownPaymentAssistanceCharlottePage() {
@@ -51,16 +53,18 @@ export default function DownPaymentAssistanceCharlottePage() {
     "@type": "Article",
     headline: "Down Payment Assistance in Charlotte, NC",
     author: {
-      "@type": "Person",
-      name: "Jacob Shope",
-      url: "https://jacobshopemortgage.com/about",
+      "@id": "https://jacobshopemortgage.com/#jacob-shope",
     },
     publisher: {
-      "@type": "Organization",
-      name: "Mpire Financial",
+      "@id": "https://jacobshopemortgage.com/#mpire-financial",
     },
     mainEntityOfPage: "https://jacobshopemortgage.com/down-payment-assistance-charlotte",
-    dateModified: "2026-10-28",
+    dateModified: "2026-12-03",
+    citation: [
+      "https://www.charlottenc.gov/Streets-and-Neighborhoods/Housing/Resources-for-Homeowners-Renters/Homeownership",
+      "https://dreamkeypartners.org/house-charlotte",
+      "https://www.nchfa.com/home-buyers/buy-home/nc-home-advantage-mortgage",
+    ],
   };
 
   return (
@@ -79,7 +83,7 @@ export default function DownPaymentAssistanceCharlottePage() {
           help with the down payment and other eligible purchase costs.
         </p>
         <p className="mt-4 leading-relaxed text-charcoal">
-          I&apos;m Jacob Shope, a Charlotte mortgage broker and Mortgage Loan Officer with Mpire Financial.
+          I&apos;m Jacob Shope, a Charlotte mortgage broker and Mortgage Loan Officer with Mpire Financial, NMLS# 2090979.
           My job is to help you compare the assistance program with the first mortgage so you understand
           the payment, cash needed at closing, and any repayment or forgiveness terms before you make an offer.
         </p>
@@ -101,8 +105,13 @@ export default function DownPaymentAssistanceCharlottePage() {
                 purchase price, homebuyer education, and use of an approved lender. Program limits and funding can change, so the current
                 program rules should be checked for the specific property and borrower.
               </p>
+              <p className="mt-4 leading-relaxed text-charcoal">
+                The City currently lists a $365,000 purchase-price ceiling. The advertised maximum of $80,000 includes potential matching funds;
+                it is not the amount every eligible buyer receives. A Charlotte mailing address alone is not proof that a property is inside city limits.
+                Check the address using the program administrator&apos;s mapping tool, confirm funding and participating-lender status, and plan for required homebuyer education.
+              </p>
               <a
-                href="https://dreamkeypartners.org/house-charlotte-program/"
+                href="https://dreamkeypartners.org/house-charlotte"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-5 inline-flex font-medium text-gold hover:underline"
@@ -129,6 +138,11 @@ export default function DownPaymentAssistanceCharlottePage() {
                 The Agency also offers a $15,000 NC 1st Home Advantage Down Payment option for eligible first-time buyers and military veterans.
                 Current NCHFA guidance lists a 640 minimum credit score for the standard program, an income limit of $158,000, and eligible FHA,
                 VA, USDA, and conventional 30-year fixed-rate purchase loans, subject to program and underwriting requirements.
+              </p>
+              <p className="mt-4 leading-relaxed text-charcoal">
+                For example, 3% of a $300,000 first mortgage is $9,000 in potential assistance, not a guaranteed award.
+                Under the state program, forgiveness begins at the end of year 11 and is complete at the end of year 15.
+                Selling, refinancing, or transferring the home earlier can trigger repayment of the outstanding balance.
               </p>
               <a
                 href="https://www.nchfa.com/home-buyers/buy-home/nc-home-advantage-mortgage"
@@ -190,6 +204,10 @@ export default function DownPaymentAssistanceCharlottePage() {
         </div>
       </section>
 
+      <section className="mx-auto max-w-4xl px-4 pb-12 md:px-6 lg:px-8">
+        <AuthorBox />
+      </section>
+
       <section className="bg-navy py-16 text-white">
         <div className="mx-auto max-w-3xl px-4 text-center md:px-6">
           <h2 className="text-3xl font-bold">Want to know what you may qualify for?</h2>
@@ -209,7 +227,7 @@ export default function DownPaymentAssistanceCharlottePage() {
           participating lender, underwriting guidelines, and property. This page is educational and is not a commitment to lend or a guarantee of assistance.
         </p>
         <p className="mt-3">
-          Sources: City of Charlotte / DreamKey Partners HouseCharlotte program information and North Carolina Housing Finance Agency NC Home Advantage Mortgage guidance, reviewed October 28, 2026.
+          Sources: City of Charlotte / DreamKey Partners HouseCharlotte program information and North Carolina Housing Finance Agency NC Home Advantage Mortgage guidance, reviewed December 3, 2026.
         </p>
       </section>
     </div>
