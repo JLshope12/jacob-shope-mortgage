@@ -34,6 +34,7 @@ const preapprovalRefreshDate = new Date("2026-11-14T00:00:00-05:00");
 const closingCostsRefreshDate = new Date("2026-11-12T00:00:00-05:00");
 const incomeEmploymentRefreshDate = new Date("2026-11-11T00:00:00-05:00");
 const affordabilityRefreshDate = new Date("2026-11-10T00:00:00-05:00");
+const appraisalGuideRefreshDate = new Date("2026-12-04T00:00:00-05:00");
 const consolidatedProgramSlugs = new Set(["first-time-buyer", "va"]);
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -125,7 +126,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
                     ? incomeEmploymentRefreshDate
                   : path === "/how-much-house-can-i-afford-charlotte"
                     ? affordabilityRefreshDate
-                    : siteRefreshDate,
+                    : path === "/mortgage-appraisal-charlotte"
+                      ? appraisalGuideRefreshDate
+                      : siteRefreshDate,
     changeFrequency:
       path === "/newsletter" || path === "/charlotte-housing-market-september-2026"
         ? "weekly"
