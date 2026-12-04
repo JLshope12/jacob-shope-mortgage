@@ -5,6 +5,9 @@ const origin = "https://jacobshopemortgage.com";
 const pageUrl = `${origin}/mortgage-appraisal-charlotte`;
 const CFPB_APPRAISAL = "https://www.consumerfinance.gov/ask-cfpb/what-are-appraisals-and-why-do-i-need-to-look-at-them-en-167/";
 
+const OCC_ROV = "https://helpwithmybank.gov/help-topics/mortgages-home-equity/appraisals/appraisal-disagree.html";
+const VA_BUYING = "https://www.benefits.va.gov/homeloans/resources_veteran.asp";
+
 export const metadata = {
   title: "Mortgage Appraisal Charlotte NC | Jacob Shope",
   description:
@@ -23,8 +26,8 @@ const schema = {
       author: { "@id": `${origin}/#jacob-shope` },
       publisher: { "@id": `${origin}/#mpire-financial` },
       mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
-      dateModified: "2026-09-08",
-      citation: [CFPB_APPRAISAL],
+      dateModified: "2026-12-04",
+      citation: [CFPB_APPRAISAL, OCC_ROV, VA_BUYING],
     },
     {
       "@type": "WebPage",
@@ -62,6 +65,29 @@ export default function MortgageAppraisalCharlottePage() {
         <section className="mt-12">
           <h2 className="text-2xl font-bold text-navy">What happens if the value comes in below the contract price?</h2>
           <p className="mt-4 leading-relaxed text-charcoal">A low appraisal does not automatically mean the transaction is over. The next steps depend on the contract, loan program, available cash, appraisal review options, and whether the parties can renegotiate. The financing should be reviewed before anyone assumes there is only one solution.</p>
+        </section>
+
+        <section className="mt-12">
+          <h2 className="text-2xl font-bold text-navy">How to request a review of an inaccurate appraisal</h2>
+          <p className="mt-4 leading-relaxed text-charcoal">If you believe the appraisal contains an error or overlooks relevant sales, ask your lender about its reconsideration of value (ROV) process. A reconsideration is a request for an evidence-based review, not a demand for a particular value. The Office of the Comptroller of the Currency recommends documenting the issue in writing and providing supporting information.</p>
+          <ul className="mt-4 list-disc space-y-2 pl-6 leading-relaxed text-charcoal">
+            <li>Identify the specific section of the report that appears incorrect, such as the reported living area or property features.</li>
+            <li>Gather reliable records or relevant recent closed sales and explain why each comparable is appropriate for the subject property.</li>
+            <li>For a Charlotte or Lake Norman property, consider differences in location, waterfront access, condition, lot characteristics, and property type rather than comparing sale prices alone.</li>
+            <li>Submit the information through the lender&apos;s designated process and ask how the review may affect the closing timeline.</li>
+          </ul>
+          <p className="mt-4 leading-relaxed text-charcoal">A review may or may not change the appraised value. Appraiser independence must be preserved, and a higher contract price by itself does not establish a higher market value.</p>
+          <a href={OCC_ROV} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex text-sm font-medium text-gold hover:underline">OCC guidance on disputing an appraisal</a>
+        </section>
+
+        <section className="mt-12">
+          <h2 className="text-2xl font-bold text-navy">What if a VA appraisal is below the purchase price?</h2>
+          <p className="mt-4 leading-relaxed text-charcoal">VA identifies several possible paths when an appraisal does not support the purchase price: requesting a reconsideration of value, negotiating a lower price, or paying the difference in cash if the loan and contract permit it. Before committing additional funds, review the Notice of Value, the VA escape clause, the purchase contract, and the available cash with your loan officer and real estate agent. A VA appraisal also reviews minimum property requirements, but it is not a substitute for an independent home inspection.</p>
+          <div className="mt-4 flex flex-wrap gap-4 text-sm font-medium text-gold">
+            <a href={VA_BUYING} target="_blank" rel="noopener noreferrer" className="hover:underline">Official VA home buying guidance</a>
+            <Link href="/va-loans-charlotte" className="hover:underline">VA loan guide</Link>
+            <Link href="/mortgage-closing-costs-charlotte" className="hover:underline">Cash to close and closing costs</Link>
+          </div>
         </section>
 
         <section className="mt-12 rounded-2xl border border-navy/10 bg-white p-7">
