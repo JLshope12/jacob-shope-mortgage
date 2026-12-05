@@ -5,7 +5,7 @@ const origin = "https://jacobshopemortgage.com";
 const pageUrl = `${origin}/construction-loans-charlotte`;
 const FANNIE_CTP_URL = "https://singlefamily.fanniemae.com/learning-center/originating-and-underwriting/faqs-construction-permanent-financing";
 const VA_PURCHASE_URL = "https://www.va.gov/housing-assistance/home-loans/loan-types/purchase-loan/";
-const VA_HANDBOOK_URL = "https://www.benefits.va.gov/WARMS/docs/admin26/m26-07/vap26-7-chapter7-loans-requiring-special-underwriting-guaranty-and-other-considerations.pdf";
+const VA_HANDBOOK_URL = "https://www.knowva.ebenefits.va.gov/system/templates/selfservice/va_ssnew/help/customer/locale/en-US/portal/554400000001018/content/554400000314675/VA-Pamphlet-VAP26-7-Chapter-07-Loans-Requiring-Special-Underwriting-Guaranty-and-Other-Considerations";
 const NC_CONTRACTOR_LOOKUP_URL = "https://www.nclbgc.org/";
 const MECK_PERMIT_URL = "https://code.mecknc.gov/permitting";
 const IREDELL_PERMIT_URL = "https://www.iredellcountync.gov/232/Development-Services";
@@ -47,6 +47,10 @@ const FAQS = [
     "Should a builder deposit be added to the construction budget?",
     "Only if the deposit represents a real project cost that is not already included in the itemized budget. First confirm what the deposit covers, whether it has already been paid, and how the lender will treat it. Do not add the same cost twice.",
   ],
+  [
+    "Do I make mortgage payments while my VA one-time-close home is being built?",
+    "The VA handbook generally starts regular mortgage payments at completion. Construction interest still accrues, and VA permits the Veteran to pay interest not covered by the reserve or after it runs out. Confirm the draw schedule, interest reserve, current housing expenses and permanent payment with the lender before closing.",
+  ],
 ] as const;
 
 export default function ConstructionLoansCharlottePage() {
@@ -62,7 +66,7 @@ export default function ConstructionLoansCharlottePage() {
         author: { "@id": `${origin}/#jacob-shope` },
         publisher: { "@id": `${origin}/#mpire-financial` },
         mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
-        dateModified: "2026-11-17",
+        dateModified: "2026-12-05",
         citation: [FANNIE_CTP_URL, VA_PURCHASE_URL, VA_HANDBOOK_URL, NC_CONTRACTOR_LOOKUP_URL, MECK_PERMIT_URL, IREDELL_PERMIT_URL],
       },
       {
@@ -224,6 +228,23 @@ export default function ConstructionLoansCharlottePage() {
           <p className="mt-4 leading-relaxed text-charcoal">
             The U.S. Department of Veterans Affairs states that eligible borrowers can use a VA-backed purchase loan to build a new home. The VA Lenders Handbook also states that VA permits both one-time and two-time construction loans, subject to VA underwriting and lender requirements.
           </p>
+          <h3 className="mt-6 text-lg font-bold text-navy">VA one-time-close interest, land costs and payments during the build</h3>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            Chapter 7, Topic 2 of the VA Lenders Handbook distinguishes a VA one-time-close construction loan from a two-close transaction. For VA purposes, construction loans can be treated as purchases even when the Veteran already owns the land. That does not necessarily determine the transaction classification on federal disclosures or under a particular lender&apos;s requirements.
+          </p>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            For a one-time-close loan, VA identifies documented construction costs, the outstanding land balance, eligible interest and contingency reserves, and permits not already in the build contract as acquisition-cost components. If the land is owned free and clear, its original price or current value cannot be added to acquisition cost. The loan amount remains subject to the VA value limit and applicable funding fee, as well as lender review.
+          </p>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            Regular mortgage payments generally begin at completion, but construction interest is not free. The handbook permits an interest reserve and allows a Veteran to pay interest not covered by that reserve or after it is exhausted. Builder-responsibility fees must not be passed directly to the Veteran. Ask the lender how the reserve is calculated from the draw schedule, how delays are handled and what the permanent payment will be over the remaining loan term.
+          </p>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            If you are renting or paying another mortgage while building in Charlotte or Lake Norman, plan for those expenses until you move. Ask the lender how it will evaluate your existing housing obligations, debt-to-income ratio and VA residual income for the specific loan. A payment deferral during construction is not a guarantee that current housing expenses are excluded from underwriting.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-4 text-sm font-medium">
+            <Link href="/mortgage-dti-charlotte" className="text-gold hover:underline">Understanding debt-to-income</Link>
+            <Link href="/va-loans-charlotte" className="text-gold hover:underline">Charlotte VA loan guidance</Link>
+          </div>
           <div className="mt-5 flex flex-wrap gap-4 text-sm font-medium">
             <a href={VA_PURCHASE_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">VA purchase loan guidance</a>
             <a href={VA_HANDBOOK_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">VA Lenders Handbook, Chapter 7</a>
