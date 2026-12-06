@@ -7,7 +7,8 @@ const CFPB_PREAPPROVAL_URL = "https://www.consumerfinance.gov/owning-a-home/expl
 const CFPB_SHOP_URL = "https://www.consumerfinance.gov/consumer-tools/mortgages/shopping-for-a-mortgage/";
 const CFPB_PAPERWORK_URL = "https://www.consumerfinance.gov/owning-a-home/explore/gather-and-update-your-paperwork/";
 const CFPB_PREQUAL_VS_PREAPPROVAL_URL = "https://www.consumerfinance.gov/ask-cfpb/whats-the-difference-between-a-prequalification-letter-and-a-preapproval-letter-en-127/";
-const CFPB_LOAN_ESTIMATES_URL = "https://www.consumerfinance.gov/owning-a-home/compare/compare-loan-estimates/";
+const CFPB_LOAN_ESTIMATES_URL = "https://www.consumerfinance.gov/owning-a-home/compare/request-and-review-multiple-loan-estimates/";
+const CFPB_LOAN_ESTIMATE_REQUIREMENTS_URL = "https://www.consumerfinance.gov/ask-cfpb/what-information-do-i-have-to-provide-a-lender-in-order-to-receive-a-loan-estimate-en-1987/";
 const NCREC_DUE_DILIGENCE_URL = "https://bulletins.ncrec.gov/due-diligence-fees-when-must-they-be-deposited/";
 
 export const metadata = {
@@ -29,7 +30,7 @@ const FAQS = [
   ],
   [
     "Can a pre-approval be updated?",
-    "Yes. If a home search takes time or finances change, the review may need to be refreshed.",
+    "Yes. CFPB notes that preapproval letters typically expire after 30 to 60 days. Ask your lender about its specific expiration date and whether updated documents or credit review are needed.",
   ],
   [
     "Is a prequalification as reliable as a preapproval?",
@@ -37,7 +38,7 @@ const FAQS = [
   ],
   [
     "Does a preapproval lock in my mortgage rate or lender?",
-    "No. A preapproval letter is not a guaranteed loan offer or an interest-rate lock. You can still compare official Loan Estimates from different lenders when you have a property and a signed offer.",
+    "No. A preapproval letter is not a guaranteed loan offer or an interest-rate lock. You can still compare official Loan Estimates from different lenders. For a mortgage covered by the Loan Estimate rules, a signed purchase contract is not required.",
   ],
 ] as const;
 
@@ -53,8 +54,8 @@ const schema = {
       author: { "@id": `${origin}/#jacob-shope` },
       publisher: { "@id": `${origin}/#mpire-financial` },
       mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
-      dateModified: "2026-11-14",
-      citation: [CFPB_PREAPPROVAL_URL, CFPB_SHOP_URL, CFPB_PAPERWORK_URL, CFPB_PREQUAL_VS_PREAPPROVAL_URL, CFPB_LOAN_ESTIMATES_URL, NCREC_DUE_DILIGENCE_URL],
+      dateModified: "2026-12-06",
+      citation: [CFPB_PREAPPROVAL_URL, CFPB_SHOP_URL, CFPB_PAPERWORK_URL, CFPB_PREQUAL_VS_PREAPPROVAL_URL, CFPB_LOAN_ESTIMATES_URL, CFPB_LOAN_ESTIMATE_REQUIREMENTS_URL, NCREC_DUE_DILIGENCE_URL],
     },
     {
       "@type": "WebPage",
@@ -177,9 +178,17 @@ export default function MortgagePreapprovalCharlottePage() {
             <li><strong>When does it need refreshing?</strong> Ask about the letter&apos;s expiration and what could change the financing picture, including a new debt, job or income change, or a different property type.</li>
           </ul>
           <p className="mt-4 leading-relaxed text-charcoal">
-            A preapproval is neither a promise of final approval nor a rate lock. When you have a signed purchase contract, compare actual Loan Estimates for rate, discount points, lender fees, credits, payment, and cash to close. Choosing a preapproval provider does not require you to choose that lender for the final mortgage.
+            A preapproval is neither a promise of final approval nor a rate lock. Once you identify a property, compare actual Loan Estimates for rate, discount points, lender fees, credits, payment, and cash to close. Choosing a preapproval provider does not require you to choose that lender for the final mortgage.
+          </p>
+          <h3 className="mt-6 text-xl font-bold text-navy">Do you need a signed contract to get a Loan Estimate?</h3>
+          <p className="mt-3 leading-relaxed text-charcoal">
+            No. For a mortgage subject to the Loan Estimate disclosure rules, the lender generally must send the estimate within three business days after receiving six items: your name, income, Social Security number for a credit report, property address, estimated property value, and requested loan amount. A signed purchase agreement or income verification documents cannot be required as a condition for providing that estimate. The lender can still request documentation for underwriting and final approval.
+          </p>
+          <p className="mt-3 leading-relaxed text-charcoal">
+            If you are comparing homes in Charlotte or Lake Norman, use a secure application channel for sensitive information. Compare estimates for the same loan type, term, and rate-lock assumptions, and check the <Link href="/mortgage-closing-costs-charlotte" className="font-medium text-gold hover:underline">estimated closing costs</Link> alongside the monthly payment. A Loan Estimate is not a loan approval.
           </p>
           <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium">
+            <a href={CFPB_LOAN_ESTIMATE_REQUIREMENTS_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">CFPB: when a Loan Estimate is required</a>
             <a href={CFPB_PREQUAL_VS_PREAPPROVAL_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">CFPB: prequalification vs. preapproval</a>
             <a href={CFPB_LOAN_ESTIMATES_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">CFPB: comparing Loan Estimates</a>
             <Link href="/mortgage-broker-vs-lender-charlotte" className="text-gold hover:underline">How to compare mortgage offers</Link>
