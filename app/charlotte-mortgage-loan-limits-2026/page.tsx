@@ -5,9 +5,9 @@ const origin = "https://jacobshopemortgage.com";
 const pageUrl = `${origin}/charlotte-mortgage-loan-limits-2026`;
 
 export const metadata = {
-  title: "2026 Charlotte Mortgage Loan Limits & 2027 Conforming Update",
+  title: "Charlotte Mortgage Loan Limits 2026 & 2027 | FHA, VA, Conventional",
   description:
-    "2026 Charlotte mortgage loan limits and the announced 2027 conforming limit, explained by Jacob Shope, with FHA, VA and jumbo financing guidance.",
+    "Compare 2026 Charlotte mortgage limits with announced 2027 FHA and conforming limits, effective dates, VA entitlement and county lookup resources from Jacob Shope.",
   alternates: { canonical: "/charlotte-mortgage-loan-limits-2026" },
   authors: [{ name: "Jacob Shope", url: "/about" }],
 };
@@ -22,6 +22,11 @@ const faq = [
     question: "What is the 2026 FHA loan limit in Mecklenburg County?",
     answer:
       "The 2026 FHA one-unit loan limit in Mecklenburg County is $541,287. FHA limits are set annually and vary by county and property unit count, so the exact county and property type should be confirmed before relying on the number.",
+  },
+  {
+    question: "When do the 2027 FHA mortgage limits take effect?",
+    answer:
+      "HUD's 2027 forward mortgage limits apply to FHA case numbers assigned on or after January 1, 2027. The national one-unit floor rises to $556,010. Check the actual county and unit count in HUD's FHA Mortgage Limits Search before relying on a specific local limit.",
   },
   {
     question: "Does VA have a loan limit for a borrower with full entitlement?",
@@ -41,11 +46,11 @@ const schema = {
     {
       "@type": "Article",
       "@id": `${pageUrl}#article`,
-      headline: "2026 Charlotte Mortgage Loan Limits",
+      headline: "Charlotte Mortgage Loan Limits: 2026 and 2027",
       description:
-        "A current guide to 2026 conforming, FHA, VA, and jumbo loan-limit considerations for Charlotte-area buyers.",
+        "A guide to 2026 limits and announced 2027 FHA and conforming limits, VA entitlement, and jumbo financing for Charlotte-area buyers.",
       datePublished: "2026-09-05",
-      dateModified: "2026-11-26",
+      dateModified: "2026-12-07",
       author: { "@id": `${origin}/#jacob-shope` },
       publisher: { "@id": `${origin}/#mpire-financial` },
       mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
@@ -53,6 +58,8 @@ const schema = {
         "Charlotte mortgage loan limits",
         "2026 conforming loan limit",
         "2026 FHA loan limits",
+        "2027 FHA loan limits",
+        "2027 conforming loan limits",
         "VA home loan entitlement",
         "Jumbo mortgages",
       ],
@@ -62,6 +69,8 @@ const schema = {
         "https://singlefamily.fanniemae.com/news-events/lender-letter-ll-2026-10-confirmation-conforming-loan-limit-values-2027",
         "https://www.fhfa.gov/data/conforming-loan-limit",
         "https://www.hud.gov/news/hud-no-25-145",
+        "https://www.hud.gov/news/hud-no-26-103",
+        "https://entp.hud.gov/idapp/html/hicostlook.cfm",
         "https://www.va.gov/housing-assistance/home-loans/loan-limits/",
       ],
     },
@@ -69,7 +78,7 @@ const schema = {
       "@type": "WebPage",
       "@id": `${pageUrl}#webpage`,
       url: pageUrl,
-      name: "2026 Charlotte Mortgage Loan Limits",
+      name: "Charlotte Mortgage Loan Limits: 2026 and 2027",
       isPartOf: { "@id": `${origin}/#website` },
       author: { "@id": `${origin}/#jacob-shope` },
     },
@@ -79,7 +88,7 @@ const schema = {
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: origin },
         { "@type": "ListItem", position: 2, name: "Mortgage Guides", item: `${origin}/mortgage-guides` },
-        { "@type": "ListItem", position: 3, name: "2026 Charlotte Mortgage Loan Limits", item: pageUrl },
+        { "@type": "ListItem", position: 3, name: "Charlotte Mortgage Loan Limits: 2026 and 2027", item: pageUrl },
       ],
     },
     {
@@ -99,15 +108,14 @@ export default function CharlotteMortgageLoanLimits2026Page() {
     <div className="bg-offwhite">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <article className="mx-auto max-w-4xl px-4 py-16 md:px-6 md:py-24 lg:px-8">
-        <p className="font-semibold text-gold">Updated November 26, 2026 · Charlotte mortgage guide</p>
+        <p className="font-semibold text-gold">Updated December 7, 2026 · Charlotte mortgage guide</p>
         <h1 className="mt-3 text-4xl font-bold tracking-tight text-navy md:text-5xl">
-          2026 Charlotte Mortgage Loan Limits
+          Charlotte Mortgage Loan Limits: 2026 and 2027
         </h1>
         <p className="mt-6 text-lg leading-relaxed text-charcoal">
           Loan limits matter because the same Charlotte home can fall into very different financing
           buckets depending on the loan program, county, property type, and how much the buyer needs
-          to borrow. The numbers below are the current 2026 limits I use as a starting point when I
-          am reviewing a Charlotte-area purchase.
+          to borrow. The figures below distinguish current 2026 limits from the announced 2027 limits so buyers planning a Charlotte-area purchase near year-end can compare the right financing options.
         </p>
         <p className="mt-4 leading-relaxed text-charcoal">
           I&apos;m Jacob Shope, a Charlotte mortgage broker and Mortgage Loan Officer with Mpire
@@ -128,7 +136,7 @@ export default function CharlotteMortgageLoanLimits2026Page() {
             For example, a $1 million purchase with 15% down produces an $850,000 base loan before any other adjustments. That is above the 2026 one-unit baseline but within the announced 2027 baseline. It could change which conventional or jumbo options are worth comparing, subject to the applicable county limit and all other eligibility requirements.
           </p>
           <p className="mt-4 leading-relaxed text-charcoal">
-            This announcement concerns conforming loans, not a new FHA county limit or a universal VA borrowing cap. The FHA figures below are for 2026; verify the separately published FHA limits for a 2027 transaction.
+            Conforming and FHA limits have different implementation rules. FHA has now separately announced its 2027 limits, explained below. Neither limit is a universal VA borrowing cap for borrowers with full entitlement.
           </p>
           <div className="mt-5 flex flex-wrap gap-4 text-sm font-medium text-gold">
             <a href="https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027" target="_blank" rel="noopener noreferrer" className="hover:underline">FHFA: 2027 announcement</a>
@@ -138,12 +146,30 @@ export default function CharlotteMortgageLoanLimits2026Page() {
           </div>
         </section>
 
+        <section className="mt-12 rounded-2xl border border-navy/10 bg-white p-7">
+          <h2 className="text-2xl font-bold text-navy">2027 FHA loan limits announced in December</h2>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            HUD announced the 2027 FHA forward mortgage limits on December 4, 2026. The national one-unit floor rises from $541,287 to $556,010, an increase of $14,723. The one-unit high-cost ceiling rises to $1,283,100. The new limits apply to FHA case numbers assigned on or after January 1, 2027, not simply to every loan that closes in 2027.
+          </p>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            For a Charlotte or Lake Norman purchase, check the 2027 FHA limit for the actual property county, such as Mecklenburg, Cabarrus, Gaston, or Iredell, and the number of units. The national floor is a reference point, not a substitute for the county lookup. A purchase price above the loan limit may still work if the down payment keeps the base FHA loan within the applicable limit and the borrower otherwise qualifies.
+          </p>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            For example, where the $556,010 floor applies, a $575,000 one-unit purchase with 3.5% down would have a $554,875 base loan before any financed upfront mortgage insurance. That is above the 2026 national floor but below the announced 2027 floor. This is an illustration, not an approval or a quote; verify the applicable county limit, case assignment date, appraisal, credit and other eligibility requirements.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-4 text-sm font-medium text-gold">
+            <a href="https://www.hud.gov/news/hud-no-26-103" target="_blank" rel="noopener noreferrer" className="hover:underline">HUD: 2027 FHA loan limits announcement</a>
+            <a href="https://entp.hud.gov/idapp/html/hicostlook.cfm" target="_blank" rel="noopener noreferrer" className="hover:underline">HUD: FHA county mortgage limit search</a>
+            <Link href="/fha-vs-conventional-charlotte" className="hover:underline">Compare FHA and conventional financing</Link>
+            <Link href="/first-time-homebuyer-charlotte" className="hover:underline">Charlotte first-time homebuyer guide</Link>
+          </div>
+        </section>
+
         <section className="mt-12 overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-navy/5">
           <div className="border-b border-navy/10 p-6 md:p-8">
             <h2 className="text-2xl font-bold text-navy md:text-3xl">2026 one-unit loan-limit snapshot</h2>
             <p className="mt-3 leading-relaxed text-charcoal">
-              These numbers are useful for a one-unit primary home or investment-property discussion.
-              Multi-unit limits are higher and should be checked separately.
+              These figures are reference points for one-unit properties. Loan program occupancy rules still apply; FHA and VA purchase financing generally require owner occupancy. Multi-unit limits are higher and should be checked separately.
             </p>
           </div>
           <div className="overflow-x-auto">
@@ -267,7 +293,7 @@ export default function CharlotteMortgageLoanLimits2026Page() {
           <h2 className="text-2xl font-bold">Looking at a Charlotte-area property?</h2>
           <p className="mt-3 max-w-3xl leading-relaxed text-white/85">
             Send me the address, purchase price, property type, and estimated down payment. I can
-            tell you which 2026 loan-limit bucket the scenario falls into and compare the mortgage
+            tell you which loan-limit bucket the scenario falls into and compare the mortgage
             structures from there.
           </p>
           <Link href="/contact" className="mt-6 inline-flex rounded-lg bg-gold px-5 py-3 font-semibold text-white hover:bg-gold/90">
