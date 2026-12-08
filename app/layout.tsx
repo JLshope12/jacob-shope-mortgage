@@ -164,7 +164,7 @@ export default function RootLayout({
                     name: "Jacob Shope member profile at Business Leaders of Charlotte",
                   },
                   {
-                    "@type": "VideoObject",
+                    "@type": "WebPage",
                     url: CHARLOTTE_FIRE_PROMOTION_URL,
                     name: "Charlotte Fire Promotes Jacob Shope To Captain",
                   },
