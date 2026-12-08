@@ -99,7 +99,7 @@ const profileSchema = {
       { "@type": "WebPage", url: LINKEDIN_URL, name: "Jacob Shope LinkedIn profile" },
       { "@type": "WebPage", url: BLOC_PROFILE_URL, name: "Jacob Shope member profile at Business Leaders of Charlotte" },
       {
-        "@type": "VideoObject",
+        "@type": "WebPage",
         url: CHARLOTTE_FIRE_PROMOTION_URL,
         name: "Charlotte Fire Promotes Jacob Shope To Captain",
       },
