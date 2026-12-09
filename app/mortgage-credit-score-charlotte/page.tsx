@@ -14,10 +14,14 @@ const FANNIE_DU_CREDIT_UPDATE = "https://singlefamily.fanniemae.com/applications
 const FHFA_CREDIT_SCORES = "https://www.fhfa.gov/policy/credit-scores";
 const FHFA_FICO_10T = "https://www.fhfa.gov/news/news-release/u.s.-federal-housing-approves-fico-10t-and-publishes-timeline-for-safe-and-sound-implementation";
 
+const HUD_FHA_CREDIT = "https://answers.hud.gov/FHA/s/article/Does-FHA-require-a-minimum-credit-score-and-how-is-it-determined";
+const HUD_FHA_2027_CREDIT = "https://www.hud.gov/sites/default/files/hudclips/documents/2026-11hsgml.pdf";
+const VA_CREDIT = "https://www.va.gov/housing-assistance/home-loans/loan-limits/";
+
 export const metadata = {
   title: "Credit Score for a Mortgage in Charlotte | Jacob Shope",
   description:
-    "Learn how credit can affect mortgage options in Charlotte and why the full borrower profile matters, from Jacob Shope, NMLS# 2090979.",
+    "Compare FHA, VA and conventional mortgage credit requirements in Charlotte, including FHA changes effective January 2027. By Jacob Shope, NMLS# 2090979.",
   alternates: { canonical: "/mortgage-credit-score-charlotte" },
   authors: [{ name: "Jacob Shope", url: "/about" }],
 };
@@ -55,7 +59,7 @@ const schema = {
       description:
         "A Charlotte mortgage credit guide from Jacob Shope explaining how credit fits into the broader mortgage qualification picture.",
       mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
-      dateModified: "2026-11-26",
+      dateModified: "2026-12-09",
       author: { "@id": `${origin}/#jacob-shope` },
       publisher: { "@id": `${origin}/#mpire-financial` },
       citation: [
@@ -69,6 +73,9 @@ const schema = {
         FANNIE_DU_CREDIT_UPDATE,
         FHFA_CREDIT_SCORES,
         FHFA_FICO_10T,
+        HUD_FHA_CREDIT,
+        HUD_FHA_2027_CREDIT,
+        VA_CREDIT,
       ],
       about: ["Mortgage credit scores", "Mortgage qualification", "Charlotte mortgages", "Home financing"],
     },
@@ -125,6 +132,32 @@ export default function MortgageCreditScoreCharlottePage() {
           I&apos;m Jacob Shope, a Charlotte mortgage broker and Mortgage Loan Officer with Mpire Financial, NMLS# 2090979. I help
           buyers understand how credit fits into the larger mortgage decision instead of treating one score as the entire answer.
         </p>
+
+        <section className="mt-12 rounded-2xl border border-navy/10 bg-white p-7">
+          <h2 className="text-2xl font-bold text-navy">Minimum mortgage credit scores by loan type</h2>
+          <p className="mt-3 leading-relaxed text-charcoal">
+            The following are agency rules, not a guarantee that a particular lender will approve a loan at those scores. Lenders may impose additional requirements.
+          </p>
+          <ul className="mt-4 list-disc space-y-3 pl-6 leading-relaxed text-charcoal">
+            <li><strong>FHA:</strong> For a standard purchase with traditional credit, a qualifying decision score of 580 or higher may allow 3.5% down. Scores from 500 to 579 generally require at least 10% down; scores below 500 are ineligible under the standard scored FHA rules. Borrowers without traditional credit have separate underwriting provisions.</li>
+            <li><strong>VA:</strong> VA does not set a universal minimum credit score. Individual lenders can set their own thresholds, and VA eligibility, income, credit history and other underwriting requirements still apply.</li>
+            <li><strong>Conventional:</strong> Fannie Mae Desktop Underwriter does not impose a minimum score for its automated casefile assessment. Manual underwriting and lender-specific requirements can differ.</li>
+          </ul>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            For example, on a $400,000 Charlotte-area home with an appraised value equal to the price, 3.5% down is $14,000 and 10% down is $40,000. That is a $26,000 difference in down payment alone, before closing costs, prepaid expenses, or any eligible assistance. The example assumes standard FHA purchase financing; it is not a loan offer or approval.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-4 text-sm font-medium">
+            <a href={HUD_FHA_CREDIT} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">HUD: FHA credit eligibility</a>
+            <a href={VA_CREDIT} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">VA: lender credit requirements</a>
+            <Link href="/fha-vs-conventional-charlotte" className="text-gold hover:underline">FHA vs conventional financing</Link>
+            <Link href="/va-loans-charlotte" className="text-gold hover:underline">VA loans in Charlotte</Link>
+          </div>
+          <h3 className="mt-6 text-lg font-bold text-navy">FHA credit scoring changes effective January 1, 2027</h3>
+          <p className="mt-3 leading-relaxed text-charcoal">
+            HUD Mortgagee Letter 2026-11, dated October 8, 2026, revises how FHA determines the decision score for case numbers assigned on or after January 1, 2027. It accommodates Classic FICO, VantageScore 4.0 and FICO 10T while keeping the existing score thresholds. When more than one model is submitted, FHA uses the lowest selected model score for each scored borrower, then the lowest of those borrower scores for the transaction. The same submitted model types must be used for all borrowers. Ask which models your lender supports rather than assuming the highest score from an app will determine eligibility.
+          </p>
+          <a href={HUD_FHA_2027_CREDIT} target="_blank" rel="noopener noreferrer" className="mt-4 inline-block text-sm font-medium text-gold hover:underline">HUD Mortgagee Letter 2026-11</a>
+        </section>
 
         <section className="mt-12">
           <h2 className="text-2xl font-bold text-navy md:text-3xl">Why credit matters</h2>
