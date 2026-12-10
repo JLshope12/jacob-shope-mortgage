@@ -6,6 +6,9 @@ const pageUrl = `${origin}/first-time-homebuyer-charlotte`;
 const HUD_BUYING_URL = "https://www.hud.gov/helping-americans/buying-a-home";
 const HUD_FHA_URL = "https://www.hud.gov/buying/loans";
 const NCHFA_URL = "https://www.nchfa.com/home-buyers";
+const NCREC_DUE_DILIGENCE_URL = "https://bulletins.ncrec.gov/due-diligence-questions-and-answers/";
+const NCREC_FEE_URL = "https://bulletins.ncrec.gov/but-the-seller-breached-when-should-due-diligence-fees-be-refunded/";
+const NCREC_FINANCING_URL = "https://bulletins.ncrec.gov/i-couldnt-get-a-loan-and-im-not-getting-my-earnest-money-back/";
 const CHARLOTTE_HOMEOWNERSHIP_URL =
   "https://www.charlottenc.gov/Streets-and-Neighborhoods/Housing/Resources-for-Homeowners-Renters/Homeownership";
 
@@ -56,8 +59,8 @@ export default function FirstTimeHomebuyerCharlottePage() {
         author: { "@id": `${origin}/#jacob-shope` },
         publisher: { "@id": `${origin}/#mpire-financial` },
         mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
-        dateModified: "2026-10-25",
-        citation: [HUD_BUYING_URL, HUD_FHA_URL, NCHFA_URL, CHARLOTTE_HOMEOWNERSHIP_URL],
+        dateModified: "2026-12-10",
+        citation: [HUD_BUYING_URL, HUD_FHA_URL, NCHFA_URL, CHARLOTTE_HOMEOWNERSHIP_URL, NCREC_DUE_DILIGENCE_URL, NCREC_FEE_URL, NCREC_FINANCING_URL],
       },
       {
         "@type": "WebPage",
@@ -115,6 +118,26 @@ export default function FirstTimeHomebuyerCharlottePage() {
                 <p className="mt-3 leading-relaxed text-charcoal">{body}</p>
               </div>
             ))}
+          </div>
+        </section>
+
+        <section className="mt-14 rounded-2xl border border-navy/10 bg-white p-8">
+          <h2 className="text-2xl font-bold text-navy">North Carolina due diligence and earnest money: plan for cash before closing</h2>
+          <p className="mt-4 max-w-3xl leading-relaxed text-charcoal">
+            In Charlotte and Lake Norman, buyers using the commonly used North Carolina residential purchase contract may negotiate both a due diligence fee and an earnest money deposit. The due diligence fee is generally paid directly to the seller near contract acceptance and is normally credited to the buyer at closing. If the buyer terminates, it is generally not refundable unless the contract or an applicable exception provides otherwise. Earnest money is typically held in escrow; whether it is refundable depends on the contract and when and why the transaction ends.
+          </p>
+          <p className="mt-4 max-w-3xl leading-relaxed text-charcoal">
+            For example, suppose you agree to a $3,000 due diligence fee and $2,000 earnest money deposit on a $400,000 home. You would need $5,000 for those agreed payments before closing. If your total down payment and closing expenses are $20,000 before applying the deposits, and both payments are documented and credited at settlement, the remaining amount would be $15,000 before any other adjustments. Inspection expenses and other costs paid separately may require additional cash. These are illustrative figures, not required deposits or a loan quote.
+          </p>
+          <p className="mt-4 max-w-3xl leading-relaxed text-charcoal">
+            A pre-approval is not a guarantee of final loan approval or a refund of your deposits. Before committing funds, discuss the financing and appraisal timeline with your mortgage professional, and review the due diligence deadline, deposit terms and any contingencies with your real estate agent or North Carolina closing attorney. Keep records of your payments so the lender and settlement agent can verify them.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-x-5 gap-y-3 text-sm font-medium">
+            <a href={NCREC_DUE_DILIGENCE_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">NC Real Estate Commission: due diligence questions</a>
+            <a href={NCREC_FEE_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">NCREC: due diligence fee refunds</a>
+            <a href={NCREC_FINANCING_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">NCREC: financing and earnest money</a>
+            <Link href="/mortgage-preapproval-charlotte" className="text-gold hover:underline">Mortgage pre-approval</Link>
+            <Link href="/mortgage-closing-costs-charlotte" className="text-gold hover:underline">Charlotte closing costs</Link>
           </div>
         </section>
 
