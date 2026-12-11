@@ -8,6 +8,8 @@ const VA_PURCHASE_URL = "https://www.va.gov/housing-assistance/home-loans/loan-t
 const VA_BUYING_PROCESS_URL = "https://www.va.gov/housing-assistance/home-loans/home-buying-process/";
 const VA_COE_URL = "https://www.va.gov/housing-assistance/home-loans/how-to-request-coe/";
 const VA_COSTS_URL = "https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/";
+const VA_LIMITS_URL = "https://www.va.gov/housing-assistance/home-loans/loan-limits/";
+const VA_ESCAPE_URL = "https://www.benefits.va.gov/homeloans/escape-clause.asp";
 
 export const metadata = {
   title: "VA Loans Charlotte NC | Jacob Shope Mortgage",
@@ -24,6 +26,8 @@ const FAQS = [
   ["Can VA loans be used around Charlotte and Lake Norman?", "Yes. VA financing is widely used for eligible properties throughout Charlotte, Huntersville, Cornelius, Davidson, Mooresville, and the greater Lake Norman area."],
   ["Does a Certificate of Eligibility mean my VA loan is approved?", "No. A COE confirms eligibility for the VA home loan benefit. The lender still reviews income, credit, debts, assets, and the property before approving a loan."],
   ["Does the VA 4% seller-concession limit apply to every seller-paid closing cost?", "No. VA distinguishes ordinary buyer closing costs from seller concessions. Seller concessions such as paying the VA funding fee are subject to a 4% limit based on reasonable value; ordinary closing-cost credits are treated separately."],
+  ["Can I use a VA loan again if I already have one?", "Possibly. A lender can review the entitlement charged on your COE and determine what remains for another eligible primary-residence purchase. A down payment may be needed when entitlement is limited."],
+  ["What happens if the VA appraisal comes in below the contract price?", "When the VA escape clause applies, the buyer may renegotiate, proceed with an approved financing structure and cover the gap, or cancel without forfeiting earnest money. A reconsideration of value may also be requested. Other deposits and cancellation reasons need separate contract review."],
   ["Is a VA appraisal the same as a home inspection?", "No. VA explains that its appraisal estimates market value and does not replace a separate home inspection."],
 ] as const;
 
@@ -36,10 +40,10 @@ export default function VALoansCharlottePage() {
         "@id": `${pageUrl}#article`,
         headline: "VA Loans in Charlotte, NC: Eligibility, Costs and Purchase Planning",
         mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
-        dateModified: "2026-11-03",
+        dateModified: "2026-12-11",
         author: { "@id": `${origin}/#jacob-shope` },
         publisher: { "@id": `${origin}/#mpire-financial` },
-        citation: [VA_ELIGIBILITY_URL, VA_PURCHASE_URL, VA_BUYING_PROCESS_URL, VA_COE_URL, VA_COSTS_URL],
+        citation: [VA_ELIGIBILITY_URL, VA_PURCHASE_URL, VA_BUYING_PROCESS_URL, VA_COE_URL, VA_COSTS_URL, VA_LIMITS_URL, VA_ESCAPE_URL],
       },
       {
         "@type": "WebPage",
@@ -50,7 +54,7 @@ export default function VALoansCharlottePage() {
           "VA mortgage guidance for eligible veterans, active-duty service members, and military families buying in Charlotte and Lake Norman.",
         author: { "@id": `${origin}/#jacob-shope` },
         isPartOf: { "@id": `${origin}/#website` },
-        citation: [VA_ELIGIBILITY_URL, VA_PURCHASE_URL, VA_BUYING_PROCESS_URL, VA_COE_URL, VA_COSTS_URL],
+        citation: [VA_ELIGIBILITY_URL, VA_PURCHASE_URL, VA_BUYING_PROCESS_URL, VA_COE_URL, VA_COSTS_URL, VA_LIMITS_URL, VA_ESCAPE_URL],
         about: [
           { "@type": "Thing", name: "VA home loans" },
           { "@type": "Place", name: "Charlotte, North Carolina" },
@@ -82,7 +86,7 @@ export default function VALoansCharlottePage() {
     <div className="bg-offwhite">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <section className="mx-auto max-w-5xl px-4 py-16 md:px-6 md:py-24 lg:px-8">
-        <p className="font-semibold text-gold">VA mortgage guidance from Jacob Shope</p>
+        <p className="font-semibold text-gold">Updated December 11, 2026 · VA mortgage guidance from Jacob Shope</p>
         <h1 className="mt-3 text-4xl font-bold tracking-tight text-navy md:text-5xl">VA Loans in Charlotte, NC</h1>
         <p className="mt-6 max-w-3xl text-lg leading-relaxed text-charcoal">
           I help eligible veterans, active-duty service members, and military families understand how VA financing fits a Charlotte or Lake Norman home purchase. My focus is not just getting a pre-approval. It is making sure you and your Realtor understand the financing, appraisal process, timing, and what matters before an offer is written.
@@ -124,6 +128,20 @@ export default function VALoansCharlottePage() {
         </section>
 
         <section className="mt-10 rounded-2xl border border-navy/10 bg-white p-7 md:p-8">
+          <h2 className="text-2xl font-bold text-navy">VA entitlement and buying again in Charlotte or Lake Norman</h2>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            Full VA entitlement does not have an agency loan-limit cap, but the lender still determines whether the borrower qualifies and the appraisal must support the financing. That distinction matters for higher-priced Lake Norman properties. VA purchase financing is for a home the borrower intends to occupy, not a vacation home or a purely investment purchase.
+          </p>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            If some entitlement is still tied to an earlier VA loan, the calculation changes. The VA directs lenders to start with 25% of the applicable one-unit county conforming limit and subtract the entitlement already charged on the COE. For example, using a hypothetical county limit of $800,000 and $60,000 of previously charged entitlement leaves $140,000. Multiplying that amount by four gives a $560,000 illustrative zero-down threshold under the usual 25% coverage approach. A larger purchase may require a down payment. This is not the actual Charlotte county limit or a loan approval; the COE, current county limit, appraisal and lender requirements must be reviewed.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-x-5 gap-y-3 text-sm font-medium">
+            <a href={VA_LIMITS_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">VA: entitlement and loan limits</a>
+            <Link href="/charlotte-mortgage-loan-limits-2026" className="text-gold hover:underline">Charlotte 2026 and 2027 loan limits</Link>
+          </div>
+        </section>
+
+        <section className="mt-10 rounded-2xl border border-navy/10 bg-white p-7 md:p-8">
           <h2 className="text-2xl font-bold text-navy">VA closing costs, seller credits and inspections</h2>
           <p className="mt-4 leading-relaxed text-charcoal">
             No down payment does not mean there are no expenses to plan for. VA purchase borrowers should review the Loan Estimate,
@@ -146,6 +164,21 @@ export default function VALoansCharlottePage() {
             <a href={VA_COSTS_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">VA: Funding fee and closing costs (updated October 5, 2026)</a>
             <Link href="/seller-concessions-north-carolina" className="text-gold hover:underline">Seller credit planning in North Carolina</Link>
             <Link href="/mortgage-appraisal-charlotte" className="text-gold hover:underline">Charlotte mortgage appraisal guide</Link>
+          </div>
+        </section>
+
+        <section className="mt-10 rounded-2xl border border-navy/10 bg-white p-7 md:p-8">
+          <h2 className="text-2xl font-bold text-navy">The VA escape clause and a low appraisal</h2>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            VA requires the buyer and seller to sign the escape clause when the purchase contract is executed before the VA Notice of Value, including applicable new construction contracts. If the VA value is below the agreed price, the buyer can seek a lower price, elect to proceed with the necessary funds and lender approval, or use the clause to exit without forfeiting earnest money. The buyer may also ask the lender to pursue a reconsideration of value using relevant evidence.
+          </p>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            North Carolina contracts may involve a separate due diligence fee as well as earnest money, and a builder may collect upgrade deposits. Do not assume every deposit will be returned or that the clause covers a cancellation for a reason unrelated to value. Review the exact contract and deposit terms with your Realtor and closing attorney before committing funds.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-x-5 gap-y-3 text-sm font-medium">
+            <a href={VA_ESCAPE_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">VA: escape clause requirements</a>
+            <Link href="/first-time-homebuyer-charlotte" className="text-gold hover:underline">North Carolina due diligence and earnest money</Link>
+            <Link href="/mortgage-appraisal-charlotte" className="text-gold hover:underline">Appraisal and reconsideration of value</Link>
           </div>
         </section>
 
