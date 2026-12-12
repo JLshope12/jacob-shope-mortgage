@@ -223,6 +223,16 @@ const LOCAL_RESOURCES: Record<
   ],
   "lake-norman": [
     {
+      href: "https://fris.nc.gov/",
+      label: "North Carolina Flood Risk Information System",
+      detail: "Use the state address search and flood-risk maps alongside FEMA resources; confirm the lender’s flood determination and insurance quote separately.",
+    },
+    {
+      href: "https://www.dph.ncdhhs.gov/programs/environmental-health/site-water-protection-branch",
+      label: "NC Division of Public Health: private wells and septic systems",
+      detail: "Find state guidance and local environmental health contacts for well and wastewater permits, testing, and property-specific questions.",
+    },
+    {
       href: "https://msc.fema.gov/portal/home",
       label: "FEMA Flood Map Service Center",
       detail: "Search an individual property address for official flood-hazard maps; confirm insurance requirements and pricing before relying on a payment estimate.",
@@ -288,7 +298,7 @@ const LAKE_NORMAN_TOWN_BUYER_NOTES: Record<string, string[]> = {
 
 const LOCAL_PAGE_MODIFIED: Record<string, string> = {
   charlotte: "2026-11-18",
-  "lake-norman": "2026-11-15",
+  "lake-norman": "2026-12-12",
   huntersville: "2026-11-18",
   cornelius: "2026-11-16",
   davidson: "2026-11-22",
@@ -686,7 +696,9 @@ export default async function ServiceAreaPage({ params }: Props) {
                 <a href="https://msc.fema.gov/portal/home" target="_blank" rel="noopener noreferrer" className="font-medium text-gold hover:underline">
                   FEMA Flood Map Service Center
                 </a>
-                , then request a property-specific insurance quote. A map is a starting point, not an insurance quote.
+                , and use the{" "}
+                <a href="https://fris.nc.gov/" target="_blank" rel="noopener noreferrer" className="font-medium text-gold hover:underline">North Carolina Flood Risk Information System</a>{" "}
+                for additional state mapping. Request a property-specific insurance quote and confirm the lender&apos;s flood determination. A map is a starting point, not an insurance quote.
               </li>
               <li>
                 Ask the seller and your real estate agent for available dock, pier, and shoreline paperwork.
@@ -706,12 +718,22 @@ export default async function ServiceAreaPage({ params }: Props) {
                 Discuss unusual waterfront features with the lender before appraisal ordering. Financing
                 requirements depend on the property, loan program, and appraisal findings.
               </li>
+              <li>
+                If the home uses a private well or septic system, ask for available permits, prior water-test results,
+                and septic records from the seller and the appropriate county environmental health department.
+                Confirm whether your loan program requires a new water test, inspection, or other documentation,
+                including who may collect any required sample. The{" "}
+                <a href="https://www.dph.ncdhhs.gov/programs/environmental-health/site-water-protection-branch" target="_blank" rel="noopener noreferrer" className="font-medium text-gold hover:underline">NC On-Site Water Protection Branch</a>{" "}
+                provides state guidance and local contacts. Do not assume that an existing permit or an older test satisfies the lender.
+              </li>
             </ul>
             <div className="mt-6 flex flex-wrap gap-4 text-sm font-medium">
               <Link href="/mortgage-preapproval-charlotte" className="text-gold hover:underline">Mortgage Pre-Approval</Link>
               <Link href="/mortgage-appraisal-charlotte" className="text-gold hover:underline">Mortgage Appraisal Guide</Link>
               <Link href="/construction-loans-charlotte" className="text-gold hover:underline">Construction Financing</Link>
               <Link href="/service-areas/cornelius" className="text-gold hover:underline">Cornelius Mortgage Guide</Link>
+              <Link href="/mortgage-closing-costs-charlotte" className="text-gold hover:underline">Mortgage Closing Costs</Link>
+              <Link href="/how-much-house-can-i-afford-charlotte" className="text-gold hover:underline">Home Affordability Guide</Link>
             </div>
           </section>
         )}
