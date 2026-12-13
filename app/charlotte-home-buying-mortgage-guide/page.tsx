@@ -33,10 +33,13 @@ const pageSchema = {
         "Closing costs",
         "Mortgage appraisals",
       ],
+      dateModified: "2026-12-13",
       citation: [
         "https://www.nchfa.com/home-buyers/buy-home/nc-home-advantage-mortgage",
         "https://www.charlottenc.gov/Streets-and-Neighborhoods/Housing/Resources-for-Homeowners-Renters/Homeownership",
         "https://tax.mecknc.gov/tax-bills-and-payments/tax-rates",
+        "https://www.iredellcountync.gov/382/Tax-Rates",
+        "https://www.iredellcountync.gov/390/County-Assessor-Division",
       ],
     },
     {
@@ -200,7 +203,36 @@ export default function CharlotteHomeBuyingMortgageGuidePage() {
             applicable fees. That means the exact location of the property can matter even when two
             homes have similar prices.
           </p>
-          <a href="https://tax.mecknc.gov/tax-bills-and-payments/tax-rates" target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex font-medium text-gold hover:underline">Mecklenburg County Tax Rates</a>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            For fiscal year 2026-2027, the county rate of 49.27 cents per $100 means that a home
+            assessed at $450,000 would have about $2,217 in annual county tax, or $185 per month,
+            before city or town taxes, special districts and fees. The assessed value is not
+            necessarily the purchase price. Use the parcel&apos;s actual assessment and applicable
+            taxing districts when estimating the full payment.
+          </p>
+          <h3 className="mt-6 text-xl font-bold text-navy">Buying near Lake Norman in 2027?</h3>
+          <p className="mt-3 leading-relaxed text-charcoal">
+            Iredell County&apos;s next property reappraisal takes effect January 1, 2027. A seller&apos;s
+            2026 tax bill may therefore be a poor estimate of a buyer&apos;s future escrow expense,
+            especially if the assessed value changes. The county kept its rate at 50 cents per
+            $100 for fiscal year 2026-2027, but the next tax rate and the new assessed value both
+            matter. For illustration only, a $100,000 increase in assessed value at an unchanged
+            county rate of 50 cents would add $500 a year, or about $42 per month, in county tax alone.
+            This is not a forecast of the new tax bill.
+          </p>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            When comparing homes, I recommend checking the parcel&apos;s county, municipal and
+            special-district taxes, confirming any applicable fees and using an insurance quote
+            for the actual address. If the loan includes escrow, changes in taxes or insurance can
+            change the total monthly payment even when the principal and interest are fixed.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-4 text-sm font-medium text-gold">
+            <a href="https://tax.mecknc.gov/tax-bills-and-payments/tax-rates" target="_blank" rel="noopener noreferrer" className="hover:underline">Mecklenburg County Tax Rates</a>
+            <a href="https://www.iredellcountync.gov/382/Tax-Rates" target="_blank" rel="noopener noreferrer" className="hover:underline">Iredell County Tax Rates</a>
+            <a href="https://www.iredellcountync.gov/390/County-Assessor-Division" target="_blank" rel="noopener noreferrer" className="hover:underline">Iredell County 2027 Reappraisal</a>
+            <Link href="/service-areas/lake-norman" className="hover:underline">Lake Norman Mortgage Guidance</Link>
+            <Link href="/calculators/payment" className="hover:underline">Estimate Your Monthly Payment</Link>
+          </div>
         </section>
 
         <section className="mt-12">
