@@ -7,6 +7,8 @@ const FANNIE_OCCUPANCY = "https://selling-guide.fanniemae.com/sel/b2-1.1-01/occu
 const FANNIE_RENTAL_INCOME = "https://selling-guide.fanniemae.com/sel/b3-3.8-02/rental-income-subject-property";
 const FANNIE_RENTAL_GENERAL = "https://selling-guide.fanniemae.com/sel/b3-3.8-01/rental-income";
 const FANNIE_SHORT_TERM = "https://selling-guide.fanniemae.com/sel/b3-3.8-03/rental-income-subject-property-short-term-rental";
+const FANNIE_FINANCED_PROPERTIES = "https://selling-guide.fanniemae.com/sel/b2-2-03/multiple-financed-properties-same-borrower";
+const FANNIE_RESERVES = "https://selling-guide.fanniemae.com/sel/b3-4.1-01/minimum-reserve-requirements";
 const MECK_TAX = "https://tax.mecknc.gov/tax-bills-and-payments/tax-rates";
 const IREDELL_PROPERTY_SEARCH = "https://taxweb.iredellcountync.gov/PublicAccess/RealEstate.aspx";
 const NC_TENANT_DEPOSITS = "https://www.ncleg.gov/enactedlegislation/statutes/html/byarticle/chapter_42/article_6.html";
@@ -24,6 +26,7 @@ const FAQS = [
   ["Is DSCR financing the same as a conventional investment loan?", "No. DSCR programs generally focus more heavily on property cash flow, while conventional financing typically relies more on the borrower's personal income, assets, credit, and agency guidelines."],
   ["Can rental income help with qualification?", "It can in some loan structures. The amount and documentation that may be used depend on the program, property, lease or market-rent evidence, borrower history, and applicable underwriting rules."],
   ["Can I buy a builder model home and lease it back before moving in?", "A leaseback that prevents you from moving in within the required occupancy period generally needs investment-property financing rather than a standard principal-residence loan. Disclose the full agreement to the lender before choosing the loan type; any exception must be expressly permitted under the applicable rules."],
+  ["How many financed rental properties can I have with a conventional loan?", "For a standard Fannie Mae investment-property or second-home loan run through Desktop Underwriter, the limit is generally ten financed properties, including a financed primary residence and the new purchase. Properties and obligations must be counted under the agency rules. Other programs and lender requirements can differ."],
   ["Should I choose an investment loan based only on rate?", "Usually not. Cash required, reserves, prepayment terms, appraisal requirements, property eligibility, documentation, expected cash flow, and the planned hold period can matter as much as the note rate."],
   ["Can a Charlotte short-term rental qualify using projected Airbnb income?", "Possibly, but projected booking revenue alone is not a loan approval. Fannie Mae has specific documentation rules for eligible one-unit investment-property short-term rentals, including evidence of lawful operation and qualifying rent. DSCR and other investor lenders may use different standards."],
 ] as const;
@@ -37,11 +40,11 @@ export default function InvestmentPropertyLoansCharlottePage() {
         "@id": `${pageUrl}#article`,
         headline: "Investment Property Financing in Charlotte, NC",
         description: "A practical guide to comparing conventional, DSCR, bridge, home-equity, and other financing structures for Charlotte-area real estate investors.",
-        author: { "@id": `${origin}/#jacob-shope` },
+        author: { "@type": "Person", "@id": `${origin}/#jacob-shope`, name: "Jacob Shope", url: `${origin}/about` },
         publisher: { "@id": `${origin}/#mpire-financial` },
         mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
-        dateModified: "2026-12-02",
-        citation: [FANNIE_OCCUPANCY, FANNIE_RENTAL_INCOME, FANNIE_RENTAL_GENERAL, FANNIE_SHORT_TERM, MECK_TAX, IREDELL_PROPERTY_SEARCH, NC_TENANT_DEPOSITS],
+        dateModified: "2026-12-14",
+        citation: [FANNIE_OCCUPANCY, FANNIE_RENTAL_INCOME, FANNIE_RENTAL_GENERAL, FANNIE_SHORT_TERM, FANNIE_FINANCED_PROPERTIES, FANNIE_RESERVES, MECK_TAX, IREDELL_PROPERTY_SEARCH, NC_TENANT_DEPOSITS],
       },
       {
         "@type": "WebPage",
@@ -179,6 +182,47 @@ export default function InvestmentPropertyLoansCharlottePage() {
           <div className="mt-5 flex flex-wrap gap-4 text-sm font-medium">
             <a href={FANNIE_RENTAL_INCOME} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">Fannie Mae: Standard Rental Income</a>
             <a href={FANNIE_SHORT_TERM} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">Fannie Mae: Short-Term Rental Income</a>
+          </div>
+        </section>
+
+        <section className="mt-14 rounded-2xl border border-navy/10 bg-white p-8">
+          <h2 className="text-2xl font-bold text-navy">Buying your next rental: financed property limits and reserves</h2>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            Buying a second rental in Charlotte or adding a Lake Norman property to an existing portfolio can require
+            more than the down payment and closing costs. Under Fannie Mae&apos;s standard investment-property rules
+            for Desktop Underwriter (DU), the limit is generally ten financed properties. The count includes the
+            new financed purchase and a financed primary residence, not just rentals. A personally financed duplex
+            counts as one property, not two. Special counting rules and exceptions apply, including for certain
+            properties financed through an LLC when the borrower is not personally obligated.
+          </p>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            For an investment purchase evaluated through DU, Fannie Mae specifies six months of reserves for the
+            subject property. Additional reserves for other eligible financed properties are calculated using 2%,
+            4%, or 6% of their combined unpaid mortgage and HELOC balances, depending on the total financed-property
+            count. The primary residence and subject property are excluded from that additional balance calculation.
+            Other exclusions and additional DU or lender requirements may apply.
+          </p>
+          <div className="mt-5 rounded-xl bg-offwhite p-5 text-charcoal">
+            <p className="font-semibold text-navy">Example: buying a fourth financed property</p>
+            <p className="mt-2 leading-relaxed">
+              Assume you have a financed primary residence, two existing financed rentals with eligible combined
+              outstanding balances of $300,000, and you are financing another rental with a $2,000 monthly PITIA
+              payment (principal, interest, taxes, insurance and applicable association dues).
+              Six months of subject-property reserves equals $12,000, and 2% of $300,000 equals $6,000 in
+              additional reserves, for an illustrative total of <strong>$18,000</strong> after closing.
+              Reserves are eligible assets remaining after closing, not another closing fee.
+            </p>
+          </div>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            Bring mortgage statements and a complete list of owned properties when comparing financing.
+            DSCR lenders may apply different portfolio and liquidity requirements, so compare their actual terms
+            rather than assuming conventional rules carry over.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-4 text-sm font-medium">
+            <a href={FANNIE_FINANCED_PROPERTIES} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">Fannie Mae: Multiple Financed Properties</a>
+            <a href={FANNIE_RESERVES} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">Fannie Mae: Minimum Reserve Requirements</a>
+            <Link href="/dscr-loans-charlotte" className="text-gold hover:underline">Compare DSCR financing</Link>
+            <Link href="/mortgage-closing-costs-charlotte" className="text-gold hover:underline">Plan for closing costs</Link>
           </div>
         </section>
 
