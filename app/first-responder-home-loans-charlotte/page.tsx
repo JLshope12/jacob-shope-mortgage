@@ -5,6 +5,7 @@ const origin = "https://jacobshopemortgage.com";
 const pageUrl = `${origin}/first-responder-home-loans-charlotte`;
 const CITY_HOMEOWNERSHIP_URL =
   "https://www.charlottenc.gov/Streets-and-Neighborhoods/Housing/Resources-for-Homeowners-Renters/Homeownership";
+const DREAMKEY_HOUSE_CHARLOTTE_URL = "https://dreamkeypartners.org/house-charlotte";
 const HUD_GNND_URL = "https://www.hud.gov/helping-americans/good-neighbor";
 const NCHFA_ADVANTAGE_URL = "https://www.nchfa.com/home-buyers/buy-home/nc-home-advantage-mortgage";
 
@@ -28,6 +29,10 @@ const FAQS = [
   [
     "Can Charlotte first responders use down payment assistance?",
     "Some local and state assistance programs may be available depending on income, property, occupancy, profession, and other eligibility rules. Program details can change, so current eligibility should be checked before relying on assistance in an offer strategy.",
+  ],
+  [
+    "Is there a House Charlotte matching-funds exemption for local government employees?",
+    "The City lists a Program 1B exemption for eligible first-time homebuyers employed by the City of Charlotte, Mecklenburg County or Charlotte-Mecklenburg Schools, with up to $30,000 in assistance without the usual match. Income, property, funding and other program requirements still apply. Confirm the current rules and approved lender options with DreamKey Partners.",
   ],
   [
     "Does being a firefighter or police officer make someone eligible for a VA loan?",
@@ -58,8 +63,8 @@ const schema = {
       author: { "@id": `${origin}/#jacob-shope` },
       publisher: { "@id": `${origin}/#mpire-financial` },
       mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
-      dateModified: "2026-11-08",
-      citation: [HUD_GNND_URL, NCHFA_ADVANTAGE_URL, CITY_HOMEOWNERSHIP_URL],
+      dateModified: "2026-12-15",
+      citation: [HUD_GNND_URL, NCHFA_ADVANTAGE_URL, CITY_HOMEOWNERSHIP_URL, DREAMKEY_HOUSE_CHARLOTTE_URL],
     },
     {
       "@type": "WebPage",
@@ -179,6 +184,15 @@ export default function FirstResponderHomeLoansCharlottePage() {
               <p className="mt-2 leading-relaxed text-charcoal">
                 The City of Charlotte publishes HouseCharlotte program information and housing-counseling resources. Assistance depends on the current program criteria and the property location, so do not assume a home elsewhere in the Charlotte metro or Lake Norman qualifies simply because it has a Charlotte mailing address.
               </p>
+              <p className="mt-3 leading-relaxed text-charcoal">
+                As of December 15, 2026, the City lists a Program 1B matching-funds exemption for eligible first-time buyers employed by the City of Charlotte, Mecklenburg County or Charlotte-Mecklenburg Schools. For households in the program&apos;s income band above 80% and up to 110% of area median income, the exemption can provide up to $30,000 without the usual match. This is particularly worth checking for city firefighters, police officers and other qualifying public employees. The listed purchase-price cap is $365,000.
+              </p>
+              <p className="mt-3 leading-relaxed text-charcoal">
+                This is a separate local assistance loan, not an automatic employment benefit or a grant paid at closing without conditions. DreamKey Partners administers the program and publishes the approved lender list, property map and education requirements. Confirm funding, household eligibility, the address, repayment terms and participating lender availability before relying on the assistance. I do not assume that any particular lender is approved for the program.
+              </p>
+              <a href={DREAMKEY_HOUSE_CHARLOTTE_URL} target="_blank" rel="noopener noreferrer" className="mt-3 block font-medium text-gold hover:underline">
+                DreamKey Partners: program requirements and approved lenders
+              </a>
               <a href={CITY_HOMEOWNERSHIP_URL} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block font-medium text-gold hover:underline">
                 City of Charlotte: homeownership and HouseCharlotte resources
               </a>
