@@ -66,7 +66,7 @@ export default function ConstructionLoansCharlottePage() {
         author: { "@id": `${origin}/#jacob-shope` },
         publisher: { "@id": `${origin}/#mpire-financial` },
         mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
-        dateModified: "2026-12-05",
+        dateModified: "2026-12-16",
         citation: [FANNIE_CTP_URL, VA_PURCHASE_URL, VA_HANDBOOK_URL, NC_CONTRACTOR_LOOKUP_URL, MECK_PERMIT_URL, IREDELL_PERMIT_URL],
       },
       {
@@ -237,6 +237,13 @@ export default function ConstructionLoansCharlottePage() {
           </p>
           <p className="mt-4 leading-relaxed text-charcoal">
             Regular mortgage payments generally begin at completion, but construction interest is not free. The handbook permits an interest reserve and allows a Veteran to pay interest not covered by that reserve or after it is exhausted. Builder-responsibility fees must not be passed directly to the Veteran. Ask the lender how the reserve is calculated from the draw schedule, how delays are handled and what the permanent payment will be over the remaining loan term.
+          </p>
+          <h3 className="mt-6 text-lg font-bold text-navy">How construction interest changes as draws are released</h3>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            For an illustrative construction loan using simple monthly interest on the outstanding disbursed balance, multiply the balance by the annual interest rate and divide by 12. At a hypothetical 8% annual rate, a $100,000 outstanding balance would accrue about $667 in a full month; a $300,000 balance would accrue about $2,000, and a $500,000 balance about $3,333. The same rate can produce very different interest costs as the build progresses.
+          </p>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            To estimate a reserve, list the opening balance, the amount and expected date of each draw, and the projected completion date. Add the estimated interest for each period, including any land payoff or other financed amounts on which interest accrues. Actual interest can depend on daily balances, day-count conventions, timing and the loan agreement. A delayed build may increase the amount needed. These figures are educational examples, not a current rate offer, a required VA reserve formula or an estimate of the permanent mortgage payment.
           </p>
           <p className="mt-4 leading-relaxed text-charcoal">
             If you are renting or paying another mortgage while building in Charlotte or Lake Norman, plan for those expenses until you move. Ask the lender how it will evaluate your existing housing obligations, debt-to-income ratio and VA residual income for the specific loan. A payment deferral during construction is not a guarantee that current housing expenses are excluded from underwriting.
