@@ -18,6 +18,7 @@ const QUICK_LINKS = [
 const JACOB_NMLS_URL = "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2090979";
 const MPIRE_URL = "https://www.mpirefinancialgroup.com/";
 const LINKEDIN_URL = "https://www.linkedin.com/in/jacob-shope-9b8972282";
+const BLOC_PROFILE_URL = "https://www.businessleadersofcharlotte.com/Sys/PublicProfile/75758528";
 const GOOGLE_BUSINESS_URL =
   "https://www.google.com/maps/search/?api=1&query=Jacob+Shope+Mortgage+Broker&query_place_id=ChIJoYVzko0AvIcRA-l3WlYdLW8";
 
@@ -50,6 +51,9 @@ export function Footer() {
               </a>
               <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer me" className="inline-flex text-sm font-medium text-gold hover:underline">
                 LinkedIn
+              </a>
+              <a href={BLOC_PROFILE_URL} target="_blank" rel="noopener noreferrer" className="inline-flex text-sm font-medium text-gold hover:underline">
+                Business Leaders of Charlotte member profile
               </a>
               <a
                 href="https://www.instagram.com/jlshopeloans/"
