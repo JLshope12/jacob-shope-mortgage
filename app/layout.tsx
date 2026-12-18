@@ -46,7 +46,6 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "/",
     siteName: "Jacob Shope Mortgage",
     title: "Jacob Shope | Charlotte Mortgage Broker",
     description:
