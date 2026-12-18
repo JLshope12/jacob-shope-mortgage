@@ -72,6 +72,16 @@ export const metadata = {
   description:
     "Jacob Shope is a local Charlotte mortgage broker and Mortgage Loan Officer with Mpire Financial, serving Charlotte and Lake Norman with FHA, VA, conventional, first-time buyer, investor, construction, and refinance options.",
   alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    url: "/",
+    siteName: "Jacob Shope Mortgage",
+    title: "Jacob Shope | Charlotte Mortgage Broker",
+    description:
+      "Straightforward mortgage guidance for Charlotte, Huntersville, Cornelius, Davidson, Ballantyne, and Lake Norman.",
+    images: [{ url: "/images/DSC_0084.jpg", alt: "Jacob Shope, Charlotte mortgage broker" }],
+  },
   authors: [{ name: "Jacob Shope", url: "/about" }],
 };
 
