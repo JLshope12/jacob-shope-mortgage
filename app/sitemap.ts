@@ -36,6 +36,8 @@ const closingCostsRefreshDate = new Date("2026-11-12T00:00:00-05:00");
 const incomeEmploymentRefreshDate = new Date("2026-11-11T00:00:00-05:00");
 const affordabilityRefreshDate = new Date("2026-11-10T00:00:00-05:00");
 const appraisalGuideRefreshDate = new Date("2026-12-04T00:00:00-05:00");
+const programLimitsRefreshDate = new Date("2026-12-19T00:00:00-05:00");
+const updatedProgramLimitRoutes = new Set(["/loan-programs/conventional", "/loan-programs/fha", "/loan-programs/jumbo"]);
 const consolidatedProgramSlugs = new Set(["first-time-buyer", "va"]);
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -67,7 +69,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [...mainRoutes, ...serviceRoutes, ...programRoutes].map((path) => ({
     url: `${origin}${path}`,
     lastModified:
-      path === "/blog"
+      updatedProgramLimitRoutes.has(path)
+        ? programLimitsRefreshDate
+        : path === "/blog"
         ? insightsRefreshDate
         : path === "/charlotte-home-buying-mortgage-guide"
         ? homeBuyingGuideRefreshDate
