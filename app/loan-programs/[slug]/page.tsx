@@ -13,33 +13,33 @@ const CONSOLIDATED_PROGRAM_ROUTES: Record<string, string> = {
   "first-time-buyer": "/first-time-homebuyer-charlotte",
 };
 
-const FHFA_2026_LIMITS = "https://www.fhfa.gov/data/conforming-loan-limit";
-const HUD_2026_FHA_LIMITS = "https://www.hud.gov/LENDERS";
+const FHFA_LIMITS = "https://www.fhfa.gov/data/conforming-loan-limit";
+const HUD_FHA_LIMITS = "https://www.hud.gov/hud-partners/single-family-lender";
 
 const CURRENT_FAQ_OVERRIDES: Record<string, Record<string, string>> = {
   conventional: {
     "Are conventional loan limits different in Charlotte, NC?":
-      "Conforming loan limits are set annually by the Federal Housing Finance Agency. For 2026, the national baseline limit for a one-unit property is $832,750. County-specific limits should always be confirmed with the current FHFA lookup before a purchase price or loan structure is finalized.",
+      "Conforming loan limits are set annually by the Federal Housing Finance Agency. The national one-unit baseline is $832,750 for 2026 and $855,400 for 2027. Confirm the county, number of units, and lender implementation timing before finalizing a purchase price or loan structure.",
   },
   fha: {
     "Are FHA loan limits different in the Charlotte area?":
-      "Yes. FHA loan limits are set by county and property size. For 2026, HUD set the national one-unit FHA floor at $541,287 and the high-cost ceiling at $1,249,125. The exact county limit should be confirmed with HUD's current FHA mortgage limits before a buyer relies on a maximum loan amount.",
+      "Yes. FHA loan limits are set by county and property size. For 2026, the national one-unit floor is $541,287 and the high-cost ceiling is $1,249,125. For FHA case numbers assigned on or after January 1, 2027, those figures rise to $556,010 and $1,283,100, respectively. Check the actual county limit with HUD; these national figures are not a personal borrowing limit.",
   },
   jumbo: {
     "What is the jumbo loan limit in Charlotte, NC?":
-      "A jumbo loan generally starts above the applicable conforming loan limit. For 2026, the national baseline conforming limit for a one-unit property is $832,750. The exact county limit should be confirmed with FHFA because high-cost areas can have higher limits.",
+      "A jumbo loan generally starts above the applicable conforming loan limit. The national one-unit baseline is $832,750 for 2026 and $855,400 for 2027. The actual county limit and lender implementation timing determine which threshold applies; higher-cost counties may have higher limits.",
   },
 };
 
 const OFFICIAL_RESOURCES: Record<string, { href: string; label: string }[]> = {
   conventional: [
-    { href: FHFA_2026_LIMITS, label: "FHFA: 2026 conforming loan limits" },
+    { href: FHFA_LIMITS, label: "FHFA: conforming loan limits by year and county" },
   ],
   fha: [
-    { href: HUD_2026_FHA_LIMITS, label: "HUD: 2026 FHA mortgage limits" },
+    { href: HUD_FHA_LIMITS, label: "HUD: FHA mortgage limits and effective dates" },
   ],
   jumbo: [
-    { href: FHFA_2026_LIMITS, label: "FHFA: 2026 conforming loan limits" },
+    { href: FHFA_LIMITS, label: "FHFA: conforming loan limits by year and county" },
   ],
 };
 
@@ -113,11 +113,15 @@ export default async function LoanProgramPage({ params }: Props) {
     answer: CURRENT_FAQ_OVERRIDES[program.slug]?.[item.question] ?? item.answer,
   }));
   const officialResources = OFFICIAL_RESOURCES[program.slug] ?? [];
-  const relatedGuides = RELATED_GUIDES[program.slug] ?? [
+  const baseRelatedGuides = RELATED_GUIDES[program.slug] ?? [
     { href: "/mortgage-preapproval-charlotte", label: "Charlotte Mortgage Pre-Approval" },
     { href: "/mortgage-guides", label: "Mortgage Guides" },
     { href: "/service-areas/charlotte", label: "Charlotte Mortgage Options" },
   ];
+
+  const relatedGuides = ["conventional", "fha", "jumbo"].includes(program.slug)
+    ? [...baseRelatedGuides, { href: "/charlotte-mortgage-loan-limits-2026", label: "Charlotte Mortgage Loan Limits: 2026 and 2027" }]
+    : baseRelatedGuides;
 
   const pageUrl = `${origin}/loan-programs/${program.slug}`;
   const schema = {
