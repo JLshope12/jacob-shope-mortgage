@@ -5,6 +5,8 @@ const origin = "https://jacobshopemortgage.com";
 const pageUrl = `${origin}/mortgage-credit-score-charlotte`;
 const CFPB_CREDIT_SCORE = "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-score-en-315/";
 const CFPB_MORTGAGE_CREDIT = "https://www.consumerfinance.gov/ask-cfpb/does-my-credit-score-affect-my-ability-to-get-a-mortgage-loan-or-the-mortgage-rate-i-pay-en-319/";
+const CFPB_FREE_REPORTS = "https://www.consumerfinance.gov/ask-cfpb/how-can-i-get-a-copy-of-my-credit-report-en-5/";
+const CFPB_INQUIRY_WINDOWS = "https://www.consumerfinance.gov/ask-cfpb/what-kind-of-credit-inquiry-has-no-effect-on-my-credit-score-en-321/";
 const CFPB_CREDIT_CHECKS = "https://www.consumerfinance.gov/ask-cfpb/what-exactly-happens-when-a-mortgage-lender-checks-my-credit-en-2005/";
 const CFPB_SCORE_MODELS = "https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/answers/key-terms/";
 const CFPB_REPORT_ERRORS = "https://www.consumerfinance.gov/ask-cfpb/what-are-common-credit-report-errors-that-i-should-look-for-on-my-credit-report-en-313/";
@@ -59,13 +61,15 @@ const schema = {
       description:
         "A Charlotte mortgage credit guide from Jacob Shope explaining how credit fits into the broader mortgage qualification picture.",
       mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
-      dateModified: "2026-12-09",
+      dateModified: "2026-12-21",
       author: { "@id": `${origin}/#jacob-shope` },
       publisher: { "@id": `${origin}/#mpire-financial` },
       citation: [
         CFPB_CREDIT_SCORE,
         CFPB_MORTGAGE_CREDIT,
         CFPB_CREDIT_CHECKS,
+        CFPB_FREE_REPORTS,
+        CFPB_INQUIRY_WINDOWS,
         CFPB_SCORE_MODELS,
         CFPB_REPORT_ERRORS,
         CFPB_BUYER_CREDIT_PREP,
@@ -255,6 +259,7 @@ export default function MortgageCreditScoreCharlottePage() {
             <li>
               <strong>Review all three credit reports.</strong> Check reported balances, payment history, current account
               status, and any recent missed payments. A credit report and a credit score are not the same thing.
+              The CFPB confirms that you can obtain a free report from each of the three national credit bureaus every week through <a href="https://www.annualcreditreport.com/" target="_blank" rel="noopener noreferrer" className="font-medium text-gold hover:underline">AnnualCreditReport.com</a>. Reviewing your own reports does not lower your credit score.
             </li>
             <li>
               <strong>Correct mistakes with evidence.</strong> If an account is incorrectly listed as late, the CFPB
@@ -265,11 +270,14 @@ export default function MortgageCreditScoreCharlottePage() {
             <li>
               <strong>Review the full loan plan before changing accounts.</strong> New debt, large balance changes, and
               closing accounts can affect more than one part of the file. If you are comparing lenders, the CFPB explains
-              that multiple mortgage credit checks in a 45-day shopping window are generally treated as a single
-              inquiry, so comparison shopping need not mean accepting the first offer.
+              that scoring models generally group inquiries for the same type of loan within a 14- to 45-day period.
+              The window depends on the model, so keeping mortgage rate shopping within a short period is prudent.
+              Applying for a car loan or credit card is different: those inquiries and any new monthly payments may affect your mortgage qualification.
             </li>
           </ol>
           <div className="mt-5 flex flex-wrap gap-4 text-sm font-medium">
+            <a href={CFPB_FREE_REPORTS} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">CFPB: How to get free credit reports</a>
+            <a href={CFPB_INQUIRY_WINDOWS} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">CFPB: Credit inquiry shopping windows</a>
             <a href={CFPB_REPORT_ERRORS} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">CFPB: Common report errors and disputes</a>
             <a href={CFPB_CREDIT_CHECKS} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">CFPB: Shopping for a mortgage and inquiries</a>
             <a href={CFPB_BUYER_CREDIT_PREP} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">CFPB: Preparing your credit to buy</a>
