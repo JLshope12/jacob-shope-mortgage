@@ -24,6 +24,7 @@ export const metadata = {
   description:
     "Jacob Shope provides mortgage loans throughout Charlotte, Huntersville, Cornelius, Lake Norman, Mooresville, Concord, and all of North Carolina.",
   alternates: { canonical: "/service-areas" },
+  authors: [{ name: "Jacob Shope", url: "/about" }],
 };
 
 export default function ServiceAreasHubPage() {
@@ -36,8 +37,25 @@ export default function ServiceAreasHubPage() {
     <div className="bg-offwhite py-16 md:py-24">
       <div className="mx-auto max-w-7xl px-4 md:px-6 lg:px-8">
         <h1 className="text-3xl font-bold tracking-tight text-navy md:text-4xl lg:text-5xl">
-          Areas We Serve
+          Mortgage Service Areas in Charlotte and Lake Norman
         </h1>
+        <p className="mt-5 max-w-3xl text-lg leading-relaxed text-charcoal">
+          I&apos;m Jacob Shope, a Charlotte-area mortgage broker and Mortgage Loan Officer with Mpire Financial (NMLS# 2090979). I help buyers, homeowners and investors compare financing across Charlotte, Lake Norman and surrounding communities. Your property&apos;s actual location, intended use, taxes, insurance and loan requirements can change the financing plan.
+        </p>
+        <p className="mt-4 max-w-3xl leading-relaxed text-charcoal">
+          Start with the community where you are buying, then review the loan guidance for your situation. A mailing address alone does not establish municipal tax jurisdiction or eligibility for a location-based loan or assistance program.
+        </p>
+        <nav className="mt-6 flex flex-wrap gap-x-5 gap-y-3 text-sm font-medium" aria-label="Mortgage planning resources">
+          <Link href="/service-areas/charlotte" className="text-gold hover:underline">Charlotte mortgage options</Link>
+          <Link href="/service-areas/lake-norman" className="text-gold hover:underline">Lake Norman mortgage options</Link>
+          <Link href="/mortgage-preapproval-charlotte" className="text-gold hover:underline">Mortgage pre-approval</Link>
+          <Link href="/first-time-homebuyer-charlotte" className="text-gold hover:underline">First-time buyer guide</Link>
+          <Link href="/va-loans-charlotte" className="text-gold hover:underline">VA home loans</Link>
+          <Link href="/construction-loans-charlotte" className="text-gold hover:underline">Construction financing</Link>
+          <Link href="/investment-property-loans-charlotte" className="text-gold hover:underline">Investment property financing</Link>
+          <Link href="/about" rel="author" className="text-gold hover:underline">About Jacob</Link>
+          <Link href="/licensing" className="text-gold hover:underline">Licensing and NMLS</Link>
+        </nav>
         {byGroup.map(({ label, areas }) => (
           <section key={label} className="mt-12 first:mt-12">
             <h2 className="text-xl font-bold tracking-tight text-navy md:text-2xl">
