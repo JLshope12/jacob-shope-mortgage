@@ -59,7 +59,7 @@ export default function DownPaymentAssistanceCharlottePage() {
       "@id": "https://jacobshopemortgage.com/#mpire-financial",
     },
     mainEntityOfPage: "https://jacobshopemortgage.com/down-payment-assistance-charlotte",
-    dateModified: "2026-12-03",
+    dateModified: "2026-12-24",
     citation: [
       "https://www.charlottenc.gov/Streets-and-Neighborhoods/Housing/Resources-for-Homeowners-Renters/Homeownership",
       "https://dreamkeypartners.org/house-charlotte",
@@ -109,6 +109,17 @@ export default function DownPaymentAssistanceCharlottePage() {
                 The City currently lists a $365,000 purchase-price ceiling. The advertised maximum of $80,000 includes potential matching funds;
                 it is not the amount every eligible buyer receives. A Charlotte mailing address alone is not proof that a property is inside city limits.
                 Check the address using the program administrator&apos;s mapping tool, confirm funding and participating-lender status, and plan for required homebuyer education.
+              </p>
+              <p className="mt-4 leading-relaxed text-charcoal">
+                The City distinguishes two income tiers: households at or below 80% of area median income may qualify for up to $30,000
+                in base assistance plus up to $50,000 in matching funds. For eligible households above 80% and up to 110% of area median
+                income, the published base is up to $10,000 plus up to $20,000 in matching funds. The City also lists a match exemption for
+                certain City, Mecklenburg County and Charlotte-Mecklenburg Schools employees. The published term is 30 years; review the
+                actual forgiveness and repayment conditions before accepting assistance.
+              </p>
+              <p className="mt-4 leading-relaxed text-charcoal">
+                Funding is limited. Confirm the current program tier, matching requirements, reservation status and eligible lender before
+                relying on assistance in a purchase contract. DreamKey Partners can also help buyers find the required homebuyer education.
               </p>
               <a
                 href="https://dreamkeypartners.org/house-charlotte"
@@ -227,7 +238,7 @@ export default function DownPaymentAssistanceCharlottePage() {
           participating lender, underwriting guidelines, and property. This page is educational and is not a commitment to lend or a guarantee of assistance.
         </p>
         <p className="mt-3">
-          Sources: City of Charlotte / DreamKey Partners HouseCharlotte program information and North Carolina Housing Finance Agency NC Home Advantage Mortgage guidance, reviewed December 3, 2026.
+          Sources: City of Charlotte / DreamKey Partners HouseCharlotte program information and North Carolina Housing Finance Agency NC Home Advantage Mortgage guidance, reviewed December 24, 2026.
         </p>
       </section>
     </div>
