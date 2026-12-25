@@ -85,7 +85,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
         ? homeRefreshDate
         : path === "/first-responder-home-loans-charlotte"
           ? firstResponderRefreshDate
-          : path === "/service-areas/charlotte"
+          : path === "/service-areas/charlotte-metro"
+        ? new Date("2026-12-25T00:00:00-05:00")
+        : path === "/service-areas/charlotte"
         ? charlotteServiceRefreshDate
         : path === "/service-areas/huntersville"
           ? huntersvilleServiceRefreshDate
