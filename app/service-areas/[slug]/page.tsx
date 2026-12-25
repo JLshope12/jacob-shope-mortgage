@@ -40,6 +40,12 @@ const LOCAL_RESOURCES: Record<
   string,
   { href: string; label: string; detail: string }[]
 > = {
+  "charlotte-metro": [
+    { href: "https://maps.mecklenburgcountync.gov/addressverification/", label: "Mecklenburg County address and parcel verification", detail: "Check the actual address or parcel before estimating which local taxes apply." },
+    { href: "https://tax.mecknc.gov/tax-bills-and-payments/tax-rates", label: "Mecklenburg County property-tax rates", detail: "Review county and applicable municipal taxes and fees rather than relying on the county rate alone." },
+    { href: "https://taxweb.iredellcountync.gov/PublicAccess/RealEstate.aspx", label: "Iredell County real estate search", detail: "Verify parcel information and tax records for properties in Iredell County." },
+    { href: CFPB_COMPARE_ESTIMATES_URL, label: "CFPB: compare Loan Estimates", detail: "Compare lender-controlled costs separately from estimated property taxes and insurance." },
+  ],
   charlotte: [
     {
       href: CHARLOTTE_HOMEOWNERSHIP_URL,
@@ -297,6 +303,7 @@ const LAKE_NORMAN_TOWN_BUYER_NOTES: Record<string, string[]> = {
 };
 
 const LOCAL_PAGE_MODIFIED: Record<string, string> = {
+  "charlotte-metro": "2026-12-25",
   charlotte: "2026-11-18",
   "lake-norman": "2026-12-12",
   huntersville: "2026-11-18",
@@ -474,6 +481,29 @@ export default async function ServiceAreaPage({ params }: Props) {
         <p className="mt-6 text-base leading-relaxed text-charcoal md:text-lg">
           {area.introParagraph}
         </p>
+
+        {area.slug === "charlotte-metro" && (
+          <section className="mt-10 rounded-2xl border border-charcoal/10 bg-white p-6 md:p-8">
+            <h2 className="text-2xl font-bold text-navy">Compare the complete payment across Charlotte-area communities</h2>
+            <p className="mt-4 leading-relaxed text-charcoal">
+              Two homes at the same price can have different monthly costs. Start with the actual parcel and taxing jurisdiction, a property-specific insurance quote, any HOA or condominium dues, and mortgage insurance when applicable. For example, an extra $1,200 in annual property taxes and $75 in monthly HOA dues would increase the monthly housing cost by $175, even if the principal and interest payment stays the same. This is an illustration, not a tax or loan quote.
+            </p>
+            <p className="mt-4 leading-relaxed text-charcoal">
+              If you are comparing Charlotte, Lake Norman, Concord, or Gastonia, use the local guides below to find relevant property resources. Before committing to an offer, review the complete payment, available cash, property type, and any financing conditions. When comparing Loan Estimates, a lower estimated tax or insurance amount alone does not establish that a lender is offering better financing.
+            </p>
+            <div className="mt-5 flex flex-wrap gap-x-6 gap-y-3 text-sm font-medium">
+              <Link href="/service-areas/charlotte" className="text-gold hover:underline">Charlotte mortgage guidance</Link>
+              <Link href="/service-areas/lake-norman" className="text-gold hover:underline">Lake Norman property and financing guide</Link>
+              <Link href="/service-areas/concord" className="text-gold hover:underline">Concord mortgage guidance</Link>
+              <Link href="/service-areas/gastonia" className="text-gold hover:underline">Gastonia mortgage guidance</Link>
+              <Link href="/mortgage-preapproval-charlotte" className="text-gold hover:underline">Mortgage pre-approval</Link>
+              <Link href="/how-much-house-can-i-afford-charlotte" className="text-gold hover:underline">Full payment and affordability</Link>
+              <Link href="/mortgage-closing-costs-charlotte" className="text-gold hover:underline">Closing costs and cash to close</Link>
+              <Link href="/construction-loans-charlotte" className="text-gold hover:underline">Construction financing</Link>
+              <Link href="/investment-property-loans-charlotte" className="text-gold hover:underline">Investment property financing</Link>
+            </div>
+          </section>
+        )}
 
         {area.slug === "charlotte" && (
           <section className="mt-10 rounded-2xl border border-charcoal/10 bg-white p-6 md:p-8">
