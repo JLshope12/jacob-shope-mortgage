@@ -6,6 +6,7 @@ const pageUrl = `${origin}/first-time-homebuyer-charlotte`;
 const HUD_BUYING_URL = "https://www.hud.gov/helping-americans/buying-a-home";
 const HUD_FHA_URL = "https://www.hud.gov/buying/loans";
 const NCHFA_URL = "https://www.nchfa.com/home-buyers";
+const DREAMKEY_URL = "https://dreamkeypartners.org/house-charlotte";
 const NCREC_DUE_DILIGENCE_URL = "https://bulletins.ncrec.gov/due-diligence-questions-and-answers/";
 const NCREC_FEE_URL = "https://bulletins.ncrec.gov/but-the-seller-breached-when-should-due-diligence-fees-be-refunded/";
 const NCREC_FINANCING_URL = "https://bulletins.ncrec.gov/i-couldnt-get-a-loan-and-im-not-getting-my-earnest-money-back/";
@@ -59,8 +60,8 @@ export default function FirstTimeHomebuyerCharlottePage() {
         author: { "@id": `${origin}/#jacob-shope` },
         publisher: { "@id": `${origin}/#mpire-financial` },
         mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
-        dateModified: "2026-12-10",
-        citation: [HUD_BUYING_URL, HUD_FHA_URL, NCHFA_URL, CHARLOTTE_HOMEOWNERSHIP_URL, NCREC_DUE_DILIGENCE_URL, NCREC_FEE_URL, NCREC_FINANCING_URL],
+        dateModified: "2026-12-26",
+        citation: [HUD_BUYING_URL, HUD_FHA_URL, NCHFA_URL, CHARLOTTE_HOMEOWNERSHIP_URL, DREAMKEY_URL, NCREC_DUE_DILIGENCE_URL, NCREC_FEE_URL, NCREC_FINANCING_URL],
       },
       {
         "@type": "WebPage",
@@ -156,15 +157,31 @@ export default function FirstTimeHomebuyerCharlottePage() {
           <p className="text-sm font-semibold uppercase tracking-[0.12em] text-gold">Charlotte-specific resource</p>
           <h2 className="mt-2 text-2xl font-bold text-navy">House Charlotte down payment assistance</h2>
           <p className="mt-4 max-w-3xl leading-relaxed text-charcoal">
-            As of September 18, 2026, the City of Charlotte says the House Charlotte program offers deferred and forgivable loan options for eligible first-time homebuyers. The City says qualified buyers may receive up to $80,000 in assistance that can help with down payment, closing costs, and interest-rate buydowns.
+            The City of Charlotte and its program administrator, DreamKey Partners, describe House Charlotte as deferred, potentially forgivable assistance for eligible first-time buyers. The maximum assistance is $80,000 for qualifying households in the applicable tier, including matching funds when eligible. The published purchase-price limit is $365,000 for new or existing homes within Charlotte city limits. Funding, education, income, occupancy and other program requirements apply.
           </p>
           <p className="mt-4 max-w-3xl leading-relaxed text-charcoal">
             The amount available depends on the buyer&apos;s program tier, household eligibility, the property, available program funding, and the current rules. Because those details can change, I verify the City&apos;s current program page before quoting assistance in a buyer scenario.
           </p>
           <div className="mt-5 flex flex-wrap gap-x-5 gap-y-3 text-sm font-medium">
             <a href={CHARLOTTE_HOMEOWNERSHIP_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">City of Charlotte: House Charlotte</a>
+            <a href={DREAMKEY_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">DreamKey Partners: eligibility and application process</a>
             <Link href="/down-payment-assistance-charlotte" className="text-gold hover:underline">Charlotte Down Payment Assistance Guide</Link>
             <Link href="/mortgage-preapproval-charlotte" className="text-gold hover:underline">Start with Mortgage Pre-Approval</Link>
+          </div>
+        </section>
+
+        <section className="mt-14 rounded-2xl border border-navy/10 bg-white p-8">
+          <h2 className="text-2xl font-bold text-navy">Buying outside Charlotte city limits?</h2>
+          <p className="mt-4 max-w-3xl leading-relaxed text-charcoal">
+            A Charlotte mailing address does not necessarily mean a property is within city limits. Verify the address with the House Charlotte program before relying on city assistance. If you are shopping in Huntersville, Cornelius, Davidson or Mooresville, compare statewide options instead of assuming the city program applies.
+          </p>
+          <p className="mt-4 max-w-3xl leading-relaxed text-charcoal">
+            The North Carolina Housing Finance Agency offers the NC Home Advantage Mortgage with assistance of up to 3% of the loan amount for qualified first-time and repeat buyers. A separate NC 1st Home Advantage Down Payment option offers $15,000 for eligible first-time buyers and military veterans. These programs are available through participating lenders; eligibility and repayment or forgiveness terms differ from House Charlotte. Ask a participating lender to verify the current requirements and whether any assistance can be combined before writing an offer.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-x-5 gap-y-3 text-sm font-medium">
+            <a href={NCHFA_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">NCHFA: statewide homebuyer programs</a>
+            <Link href="/service-areas/lake-norman" className="text-gold hover:underline">Lake Norman mortgage guidance</Link>
+            <Link href="/down-payment-assistance-charlotte" className="text-gold hover:underline">Compare city and state assistance</Link>
           </div>
         </section>
 
