@@ -11,6 +11,9 @@ const CFPB_LOAN_ESTIMATES_URL = "https://www.consumerfinance.gov/owning-a-home/c
 const CFPB_LOAN_ESTIMATE_REQUIREMENTS_URL = "https://www.consumerfinance.gov/ask-cfpb/what-information-do-i-have-to-provide-a-lender-in-order-to-receive-a-loan-estimate-en-1987/";
 const NCREC_DUE_DILIGENCE_URL = "https://bulletins.ncrec.gov/due-diligence-fees-when-must-they-be-deposited/";
 
+const CFPB_AFFORDABILITY_URL = "https://www.consumerfinance.gov/owning-a-home/prepare/figure-out-how-much-you-want-to-spend/";
+const CFPB_HOA_URL = "https://www.consumerfinance.gov/ask-cfpb/are-condoco-op-fees-or-homeowners-association-dues-included-in-my-monthly-mortgage-payment-en-1945/";
+
 export const metadata = {
   title: "Mortgage Pre-Approval in Charlotte | Jacob Shope",
   description:
@@ -54,8 +57,8 @@ const schema = {
       author: { "@id": `${origin}/#jacob-shope` },
       publisher: { "@id": `${origin}/#mpire-financial` },
       mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
-      dateModified: "2026-12-06",
-      citation: [CFPB_PREAPPROVAL_URL, CFPB_SHOP_URL, CFPB_PAPERWORK_URL, CFPB_PREQUAL_VS_PREAPPROVAL_URL, CFPB_LOAN_ESTIMATES_URL, CFPB_LOAN_ESTIMATE_REQUIREMENTS_URL, NCREC_DUE_DILIGENCE_URL],
+      dateModified: "2026-12-27",
+      citation: [CFPB_PREAPPROVAL_URL, CFPB_SHOP_URL, CFPB_PAPERWORK_URL, CFPB_PREQUAL_VS_PREAPPROVAL_URL, CFPB_LOAN_ESTIMATES_URL, CFPB_LOAN_ESTIMATE_REQUIREMENTS_URL, NCREC_DUE_DILIGENCE_URL, CFPB_AFFORDABILITY_URL, CFPB_HOA_URL],
     },
     {
       "@type": "WebPage",
@@ -215,6 +218,19 @@ export default function MortgagePreapprovalCharlottePage() {
             <li>Confirm the funds you expect to need at closing, and discuss whether the offer should include seller-paid closing costs or a temporary rate buydown. <Link href="/seller-concessions-north-carolina" className="font-medium text-gold hover:underline">Understand seller concessions</Link>.</li>
             <li>Tell your lender about the property type and timing. Condos, manufactured homes, and new construction may have requirements beyond your personal pre-approval. <Link href="/mortgage-appraisal-charlotte" className="font-medium text-gold hover:underline">Review appraisal considerations</Link>.</li>
           </ul>
+          <h3 className="mt-6 text-xl font-bold text-navy">Same purchase price, different monthly cost</h3>
+          <p className="mt-3 leading-relaxed text-charcoal">
+            Suppose two Charlotte-area homes have the same purchase price, loan terms, and mortgage insurance. Home A has estimated property taxes and homeowners insurance of $400 per month and no association dues. Home B has estimated taxes and insurance of $500 per month plus $250 in monthly HOA dues. Home B costs $350 more per month, or $4,200 more per year, even though the principal and interest payment is identical.
+          </p>
+          <p className="mt-3 leading-relaxed text-charcoal">
+            These are hypothetical numbers, not local tax or insurance quotes. Association dues, flood coverage where required, and other property-specific costs can change the housing expense used in qualification. Before committing to a property, ask for a revised payment estimate and a review of the debt-to-income calculation. HOA dues are usually paid separately from the mortgage, but still matter to the household budget.
+          </p>
+          <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium">
+            <a href={CFPB_AFFORDABILITY_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">CFPB: planning an affordable housing payment</a>
+            <a href={CFPB_HOA_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">CFPB: how HOA dues are paid</a>
+            <Link href="/calculators/payment" className="text-gold hover:underline">Mortgage payment calculator</Link>
+            <Link href="/mortgage-dti-charlotte" className="text-gold hover:underline">Debt-to-income guide</Link>
+          </div>
           <p className="mt-4 leading-relaxed text-charcoal">
             When your Realtor is preparing an offer, I can help check how the proposed price, financing terms, and closing timeline work together.
           </p>
