@@ -11,6 +11,9 @@ const VA_COSTS_URL = "https://www.va.gov/housing-assistance/home-loans/funding-f
 const VA_LIMITS_URL = "https://www.va.gov/housing-assistance/home-loans/loan-limits/";
 const VA_ESCAPE_URL = "https://www.benefits.va.gov/homeloans/escape-clause.asp";
 
+const MECK_VETERANS_URL = "https://css.mecknc.gov/veterans-services";
+const IREDELL_VETERANS_URL = "https://www.iredellcountync.gov/426/Veteran-Services";
+
 export const metadata = {
   title: "VA Loans Charlotte NC | Jacob Shope Mortgage",
   description:
@@ -40,10 +43,10 @@ export default function VALoansCharlottePage() {
         "@id": `${pageUrl}#article`,
         headline: "VA Loans in Charlotte, NC: Eligibility, Costs and Purchase Planning",
         mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
-        dateModified: "2026-12-11",
+        dateModified: "2026-12-28",
         author: { "@id": `${origin}/#jacob-shope` },
         publisher: { "@id": `${origin}/#mpire-financial` },
-        citation: [VA_ELIGIBILITY_URL, VA_PURCHASE_URL, VA_BUYING_PROCESS_URL, VA_COE_URL, VA_COSTS_URL, VA_LIMITS_URL, VA_ESCAPE_URL],
+        citation: [VA_ELIGIBILITY_URL, VA_PURCHASE_URL, VA_BUYING_PROCESS_URL, VA_COE_URL, VA_COSTS_URL, VA_LIMITS_URL, VA_ESCAPE_URL, MECK_VETERANS_URL, IREDELL_VETERANS_URL],
       },
       {
         "@type": "WebPage",
@@ -54,7 +57,7 @@ export default function VALoansCharlottePage() {
           "VA mortgage guidance for eligible veterans, active-duty service members, and military families buying in Charlotte and Lake Norman.",
         author: { "@id": `${origin}/#jacob-shope` },
         isPartOf: { "@id": `${origin}/#website` },
-        citation: [VA_ELIGIBILITY_URL, VA_PURCHASE_URL, VA_BUYING_PROCESS_URL, VA_COE_URL, VA_COSTS_URL, VA_LIMITS_URL, VA_ESCAPE_URL],
+        citation: [VA_ELIGIBILITY_URL, VA_PURCHASE_URL, VA_BUYING_PROCESS_URL, VA_COE_URL, VA_COSTS_URL, VA_LIMITS_URL, VA_ESCAPE_URL, MECK_VETERANS_URL, IREDELL_VETERANS_URL],
         about: [
           { "@type": "Thing", name: "VA home loans" },
           { "@type": "Place", name: "Charlotte, North Carolina" },
@@ -86,7 +89,7 @@ export default function VALoansCharlottePage() {
     <div className="bg-offwhite">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <section className="mx-auto max-w-5xl px-4 py-16 md:px-6 md:py-24 lg:px-8">
-        <p className="font-semibold text-gold">Updated December 11, 2026 · VA mortgage guidance from Jacob Shope</p>
+        <p className="font-semibold text-gold">Updated December 28, 2026 · VA mortgage guidance from Jacob Shope</p>
         <h1 className="mt-3 text-4xl font-bold tracking-tight text-navy md:text-5xl">VA Loans in Charlotte, NC</h1>
         <p className="mt-6 max-w-3xl text-lg leading-relaxed text-charcoal">
           I help eligible veterans, active-duty service members, and military families understand how VA financing fits a Charlotte or Lake Norman home purchase. My focus is not just getting a pre-approval. It is making sure you and your Realtor understand the financing, appraisal process, timing, and what matters before an offer is written.
@@ -205,6 +208,27 @@ export default function VALoansCharlottePage() {
             <a href={VA_BUYING_PROCESS_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">VA home-buying process</a>
             <a href={VA_COE_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">How to request a COE</a>
             <a href={VA_COSTS_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">Funding fee and closing costs</a>
+          </div>
+        </section>
+
+        <section className="mt-12 rounded-2xl border border-navy/10 bg-white p-7 md:p-8">
+          <h2 className="text-2xl font-bold text-navy">Local veteran benefit resources in Charlotte and Lake Norman</h2>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            If you have questions about military service records, disability benefit claims, or other VA benefits before buying a home,
+            local county veterans service offices can be a useful starting point. Mecklenburg County provides benefits counseling
+            and claims assistance; Iredell County provides benefits navigation and has offices in Statesville and Mooresville.
+            These are public resources, not mortgage lenders or endorsements of my services.
+          </p>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            For the mortgage itself, I review your Certificate of Eligibility, financing eligibility and property requirements separately.
+            If a benefit decision is pending, let your loan officer know early so the lender can verify any effect on qualifying income
+            or the VA funding fee rather than assuming a future benefit or exemption.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-x-5 gap-y-3 text-sm font-medium">
+            <a href={MECK_VETERANS_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">Mecklenburg County Veterans Services</a>
+            <a href={IREDELL_VETERANS_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">Iredell County Veteran Services</a>
+            <Link href="/service-areas/mooresville" className="text-gold hover:underline">Mooresville mortgage guidance</Link>
+            <Link href="/mortgage-income-employment-charlotte" className="text-gold hover:underline">Mortgage income documentation</Link>
           </div>
         </section>
 
