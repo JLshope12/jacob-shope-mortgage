@@ -73,6 +73,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified:
       path === "/fha-vs-conventional-charlotte"
         ? fhaComparisonRefreshDate
+        : path === "/loan-programs/conventional"
+        ? new Date("2026-12-29T00:00:00-05:00")
         : updatedProgramLimitRoutes.has(path)
         ? programLimitsRefreshDate
         : path === "/service-areas"
