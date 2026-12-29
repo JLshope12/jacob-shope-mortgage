@@ -34,6 +34,8 @@ const CURRENT_FAQ_OVERRIDES: Record<string, Record<string, string>> = {
 const OFFICIAL_RESOURCES: Record<string, { href: string; label: string }[]> = {
   conventional: [
     { href: FHFA_LIMITS, label: "FHFA: conforming loan limits by year and county" },
+    { href: "https://selling-guide.fanniemae.com/sel/b3-5.1-01/general-requirements-credit-scores", label: "Fannie Mae: credit score requirements" },
+    { href: "https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/", label: "CFPB: when PMI can be canceled" },
   ],
   fha: [
     { href: HUD_FHA_LIMITS, label: "HUD: FHA mortgage limits and effective dates" },
@@ -49,6 +51,7 @@ const RELATED_GUIDES: Record<string, { href: string; label: string }[]> = {
     { href: "/mortgage-credit-score-charlotte", label: "Mortgage Credit Score Guide" },
     { href: "/first-time-homebuyer-charlotte", label: "First-Time Homebuyer Guide" },
     { href: "/fha-vs-conventional-charlotte", label: "FHA vs. Conventional" },
+    { href: "/private-mortgage-insurance-charlotte", label: "Private Mortgage Insurance Guide" },
   ],
   fha: [
     { href: "/first-time-homebuyer-charlotte", label: "First-Time Homebuyer Guide" },
@@ -232,7 +235,7 @@ export default async function LoanProgramPage({ params }: Props) {
           <section className="mt-14 rounded-2xl border border-navy/10 bg-white p-6 md:p-7">
             <h2 className="text-2xl font-bold text-navy">Official program resources</h2>
             <p className="mt-3 leading-relaxed text-charcoal">
-              Loan limits and program rules change over time. These government resources are the source used to verify current limits before relying on a maximum loan amount.
+              Loan limits and program rules change over time. Use these official resources to verify applicable requirements before relying on a maximum loan amount or eligibility assumption.
             </p>
             <div className="mt-5 flex flex-wrap gap-4 text-sm font-medium">
               {officialResources.map((resource) => (
