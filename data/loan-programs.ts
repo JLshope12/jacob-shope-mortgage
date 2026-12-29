@@ -13,15 +13,15 @@ export const LOAN_PROGRAMS: LoanProgram[] = [
     slug: "conventional",
     name: "Conventional",
     description:
-      "Conventional loans in Charlotte and across North Carolina are not backed by the federal government. They offer flexible terms, competitive rates, and are a strong fit for buyers with good credit and a solid down payment. In the Charlotte metro, conventional financing is the most common choice for move-up buyers and those who can put down at least 3–5%.",
+      "Conventional loans in Charlotte and across North Carolina are not backed by the federal government. They offer flexible terms, competitive rates, and are a strong fit for buyers with good credit and a solid down payment. For Charlotte and Lake Norman buyers, eligible conventional options can start at 3% down, depending on occupancy, property type and program requirements.",
     keyBenefits: [
-      "Competitive interest rates for borrowers with good credit (typically 620+).",
+      "Credit and overall borrower risk affect eligibility and pricing; lender requirements vary.",
       "Flexible down payment options: as low as 3% for qualified buyers.",
-      "No upfront mortgage insurance with 20% or more down; PMI can be removed once you reach 20% equity.",
+      "Borrower-paid PMI is generally not required with 20% or more down; cancellation on eligible loans is subject to applicable rules.",
       "Wide variety of terms (15, 20, 30 years) to match your goals in the Charlotte market.",
     ],
     requirements: [
-      { label: "Credit score", value: "Typically 620+ (better rates at 740+)" },
+      { label: "Credit score", value: "Varies by underwriting and lender; Fannie Mae DU has no fixed minimum score" },
       { label: "Down payment", value: "As low as 3%; 20% avoids PMI" },
     ],
     howItWorks: [
@@ -48,12 +48,12 @@ export const LOAN_PROGRAMS: LoanProgram[] = [
       {
         question: "What is the minimum down payment for a conventional loan in North Carolina?",
         answer:
-          "You can put as little as 3% down on a conventional loan with programs like Freddie Mac Home Possible or Fannie Mae HomeReady. If you put less than 20% down, you’ll typically pay private mortgage insurance (PMI) until you reach 20% equity. Many buyers in the Charlotte area use 5–10% down and then refinance or request PMI removal once their home appreciates.",
+          "Eligible buyers may qualify for 3% down through programs such as Freddie Mac Home Possible or Fannie Mae HomeReady, subject to program requirements. Less than 20% down generally requires PMI. Cancellation depends on the loan, original property value, payment history and applicable investor or servicer rules.",
       },
       {
         question: "How does PMI work on a conventional loan?",
         answer:
-          "PMI protects the lender if you default. It’s usually required when your down payment is less than 20%. Monthly PMI is added to your payment and can often be removed once your loan-to-value drops to 80% (by paying down the loan or through home appreciation). You can also request removal with a new appraisal in some cases.",
+          "PMI protects the lender. On many covered principal-residence mortgages, borrowers may request cancellation at 80% of the original property value if required conditions are met. Automatic termination generally occurs when the balance is scheduled to reach 78% of original value if payments are current. Cancellation based on appreciation follows separate investor and servicer requirements.",
       },
       {
         question: "Are conventional loan limits different in Charlotte, NC?",
