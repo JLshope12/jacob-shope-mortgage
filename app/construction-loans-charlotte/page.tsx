@@ -4,6 +4,8 @@ import { AuthorBox } from "@/components/seo/AuthorBox";
 const origin = "https://jacobshopemortgage.com";
 const pageUrl = `${origin}/construction-loans-charlotte`;
 const FANNIE_CTP_URL = "https://singlefamily.fanniemae.com/learning-center/originating-and-underwriting/faqs-construction-permanent-financing";
+const FANNIE_SINGLE_CLOSE_URL = "https://selling-guide.fanniemae.com/sel/b5-3.1-02/conversion-construction-permanent-financing-single-closing-transactions";
+const MECK_DEMOLITION_URL = "https://code.mecknc.gov/permitting/Demolition";
 const VA_PURCHASE_URL = "https://www.va.gov/housing-assistance/home-loans/loan-types/purchase-loan/";
 const VA_HANDBOOK_URL = "https://www.knowva.ebenefits.va.gov/system/templates/selfservice/va_ssnew/help/customer/locale/en-US/portal/554400000001018/content/554400000314675/VA-Pamphlet-VAP26-7-Chapter-07-Loans-Requiring-Special-Underwriting-Guaranty-and-Other-Considerations";
 const NC_CONTRACTOR_LOOKUP_URL = "https://www.nclbgc.org/";
@@ -66,8 +68,8 @@ export default function ConstructionLoansCharlottePage() {
         author: { "@id": `${origin}/#jacob-shope` },
         publisher: { "@id": `${origin}/#mpire-financial` },
         mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
-        dateModified: "2026-12-16",
-        citation: [FANNIE_CTP_URL, VA_PURCHASE_URL, VA_HANDBOOK_URL, NC_CONTRACTOR_LOOKUP_URL, MECK_PERMIT_URL, IREDELL_PERMIT_URL],
+        dateModified: "2026-12-30",
+        citation: [FANNIE_CTP_URL, FANNIE_SINGLE_CLOSE_URL, MECK_DEMOLITION_URL, VA_PURCHASE_URL, VA_HANDBOOK_URL, NC_CONTRACTOR_LOOKUP_URL, MECK_PERMIT_URL, IREDELL_PERMIT_URL],
       },
       {
         "@type": "WebPage",
@@ -195,6 +197,40 @@ export default function ConstructionLoansCharlottePage() {
             <a href={FANNIE_CTP_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">Fannie Mae: land ownership and single-closing FAQs</a>
             <Link href="/mortgage-closing-costs-charlotte" className="text-gold hover:underline">Understanding cash to close</Link>
             <Link href="/mortgage-appraisal-charlotte" className="text-gold hover:underline">Construction appraisal questions</Link>
+          </div>
+        </section>
+
+        <section className="mt-14 rounded-2xl border border-navy/10 bg-white p-8">
+          <h2 className="text-2xl font-bold text-navy">Buying land with an existing home or replacing an older house</h2>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            A parcel does not have to look like a vacant building lot to be worth discussing with a construction lender.
+            Fannie Mae&apos;s construction-to-permanent FAQ specifically allows a borrower to tear down an existing house
+            on a lot the borrower already owns and rebuild through a single-closing transaction, subject to the remaining
+            requirements. Its Selling Guide separately describes single-closing purchases that finance the lot acquisition
+            and construction together. The teardown FAQ addresses already-owned land; it does not guarantee that a lender
+            will accept a purchase of land with an existing dwelling, or finance demolition and removal costs.
+          </p>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            Before making an offer on acreage or an older home near Charlotte or Lake Norman, establish whether the plan
+            is to renovate the existing dwelling or remove it and construct a new one. Ask the lender to confirm property
+            eligibility, the timing of demolition, the treatment of any existing manufactured home and its title,
+            and whether documented removal costs can be included in the approved construction budget.
+            Do not begin demolition before coordinating with the lender, insurer, and local permitting authority.
+          </p>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            Obtain separate written estimates for removal, site preparation, utility disconnections and reconnections,
+            and the proposed build. Confirm zoning, setbacks, well or septic capacity, and any required inspections for
+            the exact parcel. Mecklenburg County publishes specific demolition and structure move-off permit guidance;
+            requirements outside Mecklenburg must be checked with the appropriate jurisdiction.
+            If you intend to stay in your current home while building, review current housing costs, available equity,
+            and the proposed sale timeline with the lender before relying on those proceeds.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-x-5 gap-y-3 text-sm font-medium">
+            <a href={FANNIE_CTP_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">Fannie Mae: construction FAQs, question 5</a>
+            <a href={FANNIE_SINGLE_CLOSE_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">Fannie Mae: single-closing purchase and refinance rules</a>
+            <a href={MECK_DEMOLITION_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">Mecklenburg demolition and move-off permits</a>
+            <Link href="/bridge-loans-charlotte" className="text-gold hover:underline">Financing a move before selling your current home</Link>
+            <Link href="/home-equity-heloc-charlotte" className="text-gold hover:underline">Home equity financing considerations</Link>
           </div>
         </section>
 
