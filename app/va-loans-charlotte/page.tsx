@@ -13,6 +13,10 @@ const VA_ESCAPE_URL = "https://www.benefits.va.gov/homeloans/escape-clause.asp";
 
 const MECK_VETERANS_URL = "https://css.mecknc.gov/veterans-services";
 const IREDELL_VETERANS_URL = "https://www.iredellcountync.gov/426/Veteran-Services";
+const NC_DISABLED_VETERAN_TAX_URL = "https://www.milvets.nc.gov/benefits-services/veterans-property-tax-relief";
+const MECK_DISABLED_VETERAN_TAX_URL = "https://tax.mecknc.gov/tax-relief-programs/disabled-veterans-homestead-exclusion";
+const IREDELL_DISABLED_VETERAN_TAX_URL = "https://www.iredellcountync.gov/408/Disabled-Veteran-Property-Tax-Homestead-";
+
 
 export const metadata = {
   title: "VA Loans Charlotte NC | Jacob Shope Mortgage",
@@ -43,10 +47,10 @@ export default function VALoansCharlottePage() {
         "@id": `${pageUrl}#article`,
         headline: "VA Loans in Charlotte, NC: Eligibility, Costs and Purchase Planning",
         mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
-        dateModified: "2026-12-28",
+        dateModified: "2027-01-01",
         author: { "@id": `${origin}/#jacob-shope` },
         publisher: { "@id": `${origin}/#mpire-financial` },
-        citation: [VA_ELIGIBILITY_URL, VA_PURCHASE_URL, VA_BUYING_PROCESS_URL, VA_COE_URL, VA_COSTS_URL, VA_LIMITS_URL, VA_ESCAPE_URL, MECK_VETERANS_URL, IREDELL_VETERANS_URL],
+        citation: [VA_ELIGIBILITY_URL, VA_PURCHASE_URL, VA_BUYING_PROCESS_URL, VA_COE_URL, VA_COSTS_URL, VA_LIMITS_URL, VA_ESCAPE_URL, MECK_VETERANS_URL, IREDELL_VETERANS_URL, NC_DISABLED_VETERAN_TAX_URL, MECK_DISABLED_VETERAN_TAX_URL, IREDELL_DISABLED_VETERAN_TAX_URL],
       },
       {
         "@type": "WebPage",
@@ -57,7 +61,7 @@ export default function VALoansCharlottePage() {
           "VA mortgage guidance for eligible veterans, active-duty service members, and military families buying in Charlotte and Lake Norman.",
         author: { "@id": `${origin}/#jacob-shope` },
         isPartOf: { "@id": `${origin}/#website` },
-        citation: [VA_ELIGIBILITY_URL, VA_PURCHASE_URL, VA_BUYING_PROCESS_URL, VA_COE_URL, VA_COSTS_URL, VA_LIMITS_URL, VA_ESCAPE_URL, MECK_VETERANS_URL, IREDELL_VETERANS_URL],
+        citation: [VA_ELIGIBILITY_URL, VA_PURCHASE_URL, VA_BUYING_PROCESS_URL, VA_COE_URL, VA_COSTS_URL, VA_LIMITS_URL, VA_ESCAPE_URL, MECK_VETERANS_URL, IREDELL_VETERANS_URL, NC_DISABLED_VETERAN_TAX_URL, MECK_DISABLED_VETERAN_TAX_URL, IREDELL_DISABLED_VETERAN_TAX_URL],
         about: [
           { "@type": "Thing", name: "VA home loans" },
           { "@type": "Place", name: "Charlotte, North Carolina" },
@@ -89,7 +93,7 @@ export default function VALoansCharlottePage() {
     <div className="bg-offwhite">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <section className="mx-auto max-w-5xl px-4 py-16 md:px-6 md:py-24 lg:px-8">
-        <p className="font-semibold text-gold">Updated December 28, 2026 · VA mortgage guidance from Jacob Shope</p>
+        <p className="font-semibold text-gold">Updated January 1, 2027 · VA mortgage guidance from Jacob Shope</p>
         <h1 className="mt-3 text-4xl font-bold tracking-tight text-navy md:text-5xl">VA Loans in Charlotte, NC</h1>
         <p className="mt-6 max-w-3xl text-lg leading-relaxed text-charcoal">
           I help eligible veterans, active-duty service members, and military families understand how VA financing fits a Charlotte or Lake Norman home purchase. My focus is not just getting a pre-approval. It is making sure you and your Realtor understand the financing, appraisal process, timing, and what matters before an offer is written.
@@ -229,6 +233,37 @@ export default function VALoansCharlottePage() {
             <a href={IREDELL_VETERANS_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">Iredell County Veteran Services</a>
             <Link href="/service-areas/mooresville" className="text-gold hover:underline">Mooresville mortgage guidance</Link>
             <Link href="/mortgage-income-employment-charlotte" className="text-gold hover:underline">Mortgage income documentation</Link>
+          </div>
+        </section>
+
+        <section className="mt-12 rounded-2xl border border-navy/10 bg-white p-7 md:p-8">
+          <h2 className="text-2xl font-bold text-navy">North Carolina property tax relief for qualifying disabled veterans</h2>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            North Carolina offers a disabled veteran homestead exclusion that removes the first $45,000 of assessed value
+            from taxation on a qualifying owner&apos;s permanent residence. It is not a $45,000 reduction in the tax bill
+            or a blanket exemption for every VA borrower. Qualifying veterans with a permanent and total service-connected
+            disability or eligible specially adapted housing benefits, and certain surviving spouses, may qualify.
+            Ownership, occupancy, service and other eligibility requirements apply. The program has no age or income limit.
+          </p>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            For illustration, a qualifying residence assessed at $400,000 would have $355,000 of taxable value after the
+            exclusion, before any other applicable adjustments. At a hypothetical combined tax rate of $0.80 per $100 of
+            taxable value, the exclusion would reduce annual taxes by $360, or $30 per month. Actual county and municipal
+            rates, assessments and charges vary; this is not a local tax quote.
+          </p>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            The state directs applicants to obtain certification using Form NCDVA-9 and submit it with Form AV-9 to the
+            county tax office. The timely filing deadline is generally June 1; eligibility is assessed as of January 1.
+            If you are purchasing a home, confirm the applicable tax year and eligibility with the county assessor.
+            I would not assume reduced taxes in a mortgage payment or qualification estimate until the lender verifies
+            the appropriate treatment. This state property tax benefit is separate from the federal VA funding fee exemption.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-x-5 gap-y-3 text-sm font-medium">
+            <a href={NC_DISABLED_VETERAN_TAX_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">NC Department of Military and Veterans Affairs: property tax relief</a>
+            <a href={MECK_DISABLED_VETERAN_TAX_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">Mecklenburg County: disabled veterans homestead exclusion</a>
+            <a href={IREDELL_DISABLED_VETERAN_TAX_URL} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">Iredell County: disabled veteran exclusion</a>
+            <Link href="/calculators/payment" className="text-gold hover:underline">Estimate a mortgage payment</Link>
+            <Link href="/service-areas/charlotte" className="text-gold hover:underline">Charlotte mortgage guidance</Link>
           </div>
         </section>
 
