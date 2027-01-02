@@ -43,7 +43,7 @@ export default function InvestmentPropertyLoansCharlottePage() {
         author: { "@type": "Person", "@id": `${origin}/#jacob-shope`, name: "Jacob Shope", url: `${origin}/about` },
         publisher: { "@id": `${origin}/#mpire-financial` },
         mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
-        dateModified: "2026-12-14",
+        dateModified: "2027-01-02",
         citation: [FANNIE_OCCUPANCY, FANNIE_RENTAL_INCOME, FANNIE_RENTAL_GENERAL, FANNIE_SHORT_TERM, FANNIE_FINANCED_PROPERTIES, FANNIE_RESERVES, MECK_TAX, IREDELL_PROPERTY_SEARCH, NC_TENANT_DEPOSITS],
       },
       {
@@ -253,6 +253,33 @@ export default function InvestmentPropertyLoansCharlottePage() {
           <p className="mt-4 text-sm leading-relaxed text-charcoal">
             These resources help with property research; they do not replace a tax, legal, insurance, or property-management professional&apos;s review.
           </p>
+        </section>
+
+        <section className="mt-14 rounded-2xl border border-navy/10 bg-white p-8">
+          <h2 className="text-2xl font-bold text-navy">A rental can qualify for financing and still have thin cash flow</h2>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            When comparing Charlotte-area rentals, separate the lender&apos;s qualifying calculation from your own operating budget.
+            For example, suppose a long-term rental has $2,600 in monthly rent, a $2,000 monthly principal, interest, taxes,
+            insurance and association-dues payment, and no owner-paid utilities. These figures are illustrative, not a quote
+            or a local market rent estimate.
+          </p>
+          <ul className="mt-5 list-disc space-y-3 pl-6 leading-relaxed text-charcoal">
+            <li>Rent less the housing payment: $600 per month.</li>
+            <li>Set aside 5% of rent for vacancy ($130), 8% for management ($208), and 5% for repairs and capital expenses ($130).</li>
+            <li>Illustrative remaining cash flow: $132 per month, before income taxes and any other owner expenses.</li>
+          </ul>
+          <p className="mt-4 leading-relaxed text-charcoal">
+            The simple rent-to-payment ratio is 1.30, but a DSCR lender may calculate its ratio differently and may require
+            additional documentation or reserves. The operating allowances above are assumptions, not lender rules.
+            Actual costs can be substantially higher. Before buying in Mecklenburg or Iredell County, verify the parcel&apos;s
+            taxes, insurance quote, association dues, realistic rent and operating expenses, then stress-test a vacancy or repair.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium">
+            <Link href="/dscr-loans-charlotte" className="text-gold hover:underline">Understand DSCR financing</Link>
+            <Link href="/calculators/payment" className="text-gold hover:underline">Estimate a mortgage payment</Link>
+            <Link href="/service-areas/charlotte" className="text-gold hover:underline">Charlotte property tax considerations</Link>
+            <Link href="/service-areas/lake-norman" className="text-gold hover:underline">Lake Norman property considerations</Link>
+          </div>
         </section>
 
         <section className="mt-14 rounded-2xl bg-white p-8 ring-1 ring-navy/5">
